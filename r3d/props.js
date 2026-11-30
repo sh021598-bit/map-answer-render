@@ -76,6 +76,8 @@ function makeCar(color,sz=1){const g=new THREE.Group();
   return g}
 function trailTube(pts,color,r=0.014){const curve=new THREE.CatmullRomCurve3(pts,false,'centripetal',0.3);
   const tg=new THREE.TubeGeometry(curve,Math.max(24,pts.length*3),r,6,false);const m=new THREE.Mesh(tg,glow(color));m.userData.curve=curve;m.userData.total=tg.index.count;tg.setDrawRange(0,0);return m}
+// drape: 선을 지형 위(높이 +drape)로 — 산지에서 선이 땅에 묻히지 않게, 격자 0.02 간격으로 점을 채움
+const drapePts=(a)=>{const o=[];for(let i=0;i<a.length-1;i++){const k=Math.max(1,Math.ceil(a[i].distanceTo(a[i+1])/0.02));for(let j=0;j<k;j++)o.push(a[i].clone().lerp(a[i+1],j/k))}o.push(a[a.length-1].clone());return o};
 const reveal=(m,f)=>{const n=m.userData.total, seg=6*6;m.geometry.setDrawRange(0,Math.floor(clamp01(f)*n/seg)*seg)};
 // spine of a country: centre line north→south
 function spine(key){const id=meta.ids[key];const out=[];for(let gy=0;gy<meta.NY;gy+=8){let sx=0,c=0;for(let gx=0;gx<meta.NX;gx++){if(cid[gy*meta.NX+gx]===id){sx+=gx;c++}}
@@ -177,7 +179,7 @@ for(const p of CFG.props){const it={p,root:new THREE.Group()};it.root.visible=fa
     const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(pos,3));g.setAttribute('uv',new THREE.Float32BufferAttribute(uv,2));g.setIndex(idx);
     const c=document.createElement('canvas');c.width=8;c.height=256;const gx=c.getContext('2d');const gr=gx.createLinearGradient(0,256,0,0);gr.addColorStop(0,'rgba(255,200,61,0.85)');gr.addColorStop(0.35,'rgba(255,200,61,0.35)');gr.addColorStop(1,'rgba(255,200,61,0)');gx.fillStyle=gr;gx.fillRect(0,0,8,256);
     const tx=new THREE.CanvasTexture(c);it.wall=new THREE.Mesh(g,new THREE.MeshBasicMaterial({map:tx,transparent:true,side:THREE.DoubleSide,depthWrite:false,toneMapped:false}));it.root.add(it.wall);
-    const top=pts.map(v=>new THREE.Vector3(v.x,0.012,v.z));it.trail=trailTube(top,p.color||'#ffc83d',0.006*sz);it.root.add(it.trail);it.H=H;break}
+    const top=p.drape?drapePts(pts,p.drape).map(v=>new THREE.Vector3(v.x,groundAtW(v.x,v.z)+p.drape,v.z)):pts.map(v=>new THREE.Vector3(v.x,0.012,v.z));it.trail=trailTube(top,p.color||'#ffc83d',0.006*sz);it.root.add(it.trail);it.H=H;break}
   case 'swimmer':{const pts=p.path.map(q=>{const v=W(q);v.y=0.004;return v});it.trail=trailTube(pts,'#e8f4ff',0.006*sz);it.trail.material=glow('#cfe6ff');it.trail.material.opacity=0.8;it.root.add(it.trail);
     const g=new THREE.Group();const s=0.03*sz;const skin=clay('#eebf98'),cap=clay(p.color||'#ffc83d');g.add(mesh(new THREE.SphereGeometry(s*0.5,20,14),cap,{y:s*0.15}));
     g.add(mesh(new THREE.CapsuleGeometry(s*0.32,s*1.1,6,12),clay('#22324a'),{x:-s*0.9,y:-s*0.05}));g.children[1].rotation.z=Math.PI/2;
