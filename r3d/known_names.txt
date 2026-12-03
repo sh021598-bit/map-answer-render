@@ -119,3 +119,5 @@ England
 Dover
 Strait
 Doggerland
+Dogger
+Bank
