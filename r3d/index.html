@@ -58,6 +58,7 @@ const scene=new THREE.Scene(); scene.fog=new THREE.Fog(0x0d1626,9,24);
 const geo=new THREE.PlaneGeometry((NX-1)*S,(NY-1)*S,NX-1,NY-1); geo.rotateX(-Math.PI/2);
 const pos=geo.attributes.position, N=pos.count, col=new Float32Array(N*3), base=new Float32Array(N), baseCol=new Float32Array(N*3), cid=new Uint8Array(N), rowOf=new Float32Array(N);
 const C=(h)=>new THREE.Color(h);
+const landA=new Uint8Array(N), SL=CFG.sea_level||null, EV=SL?new Float32Array(await (await fetch('data/elev.bin')).arrayBuffer()):null, SLC=new THREE.Color((SL&&SL.color)||'#a8b86a'), SLS=new THREE.Color('#123a5e');   // sea_level: {장면: 미터(음수=바다가 빠짐·양수=잠김), color} — 2026-12-03 016
 const SEA_D=C('#0b1b33'),SEA_S=C('#1d4f7a'),LAND_L=C('#d8cdb8'),LAND_M=C('#c2b49a'),LAND_H=C('#efe9df');
 const tmp=new THREE.Color();
 for(let i=0;i<N;i++){const gx=i%NX, gy=Math.floor(i/NX), p=(gy*NX+gx)*4;
@@ -66,6 +67,7 @@ for(let i=0;i<N;i++){const gx=i%NX, gy=Math.floor(i/NX), p=(gy*NX+gx)*4;
   let y; if(land>0.5){ y=0.02+Math.pow(h,1.35)*HS; tmp.copy(LAND_L).lerp(LAND_M,Math.min(1,h*2)).lerp(LAND_H,Math.max(0,(h-0.45)*2)); }
   else { y=-0.06-0.08*(1-cs); tmp.copy(SEA_D).lerp(SEA_S,cs*0.9); }
   const e=land*(1-land)*4; if(e>0.05){ y=y*(land)+(-0.04)*(1-land); }
+  landA[i]=land>0.5?1:0;
   base[i]=y; pos.setY(i,y); baseCol[i*3]=tmp.r;baseCol[i*3+1]=tmp.g;baseCol[i*3+2]=tmp.b; }
 col.set(baseCol); geo.setAttribute('color',new THREE.BufferAttribute(col,3)); geo.computeVertexNormals();
 const terr=new THREE.Mesh(geo,new THREE.MeshStandardMaterial({vertexColors:true,roughness:0.92,metalness:0}));
@@ -196,6 +198,12 @@ window.frame=(t)=>{
   for(const key of Object.keys(HL)){const h=HL[key],c=cur[key]; if(c.tint<0.01&&c.lift<0.01) continue;
     const lf=c.lift*0.09; for(const j of h.idx){P[j*3+1]=(base[j]>0.03?base[j]*EX:base[j])+lf; const m=c.tint*0.85;
       col[j*3]=baseCol[j*3]*(1-m)+h.col.r*m; col[j*3+1]=baseCol[j*3+1]*(1-m)+h.col.g*m; col[j*3+2]=baseCol[j*3+2]*(1-m)+h.col.b*m;}}
+  if(SL){const lvA=i?(+SL[prev]||0):0, lvB=+SL[s]||0, L=lvA+(lvB-lvA)*ease(Math.min(1,ls/1.8));   // 해수면 변화: 고도(data/elev.bin, 미터) 기준으로 바다↔땅
+    if(Math.abs(L)>0.5) for(let j=0;j<N;j++){const e=EV[j];
+      if(L<0&&!landA[j]&&e>L){const k=Math.min(1,(e-L)/6), y=P[j*3+1]*(1-k)+(0.02+Math.max(0,e-L)/7000*HS*0.6)*k; P[j*3+1]=y;
+        col[j*3]=col[j*3]*(1-k)+SLC.r*k; col[j*3+1]=col[j*3+1]*(1-k)+SLC.g*k; col[j*3+2]=col[j*3+2]*(1-k)+SLC.b*k;}
+      else if(L>0&&landA[j]&&e<L){const k=Math.min(1,(L-e)/6); P[j*3+1]=P[j*3+1]*(1-k)+(-0.07)*k;
+        col[j*3]=col[j*3]*(1-k)+SLS.r*k; col[j*3+1]=col[j*3+1]*(1-k)+SLS.g*k; col[j*3+2]=col[j*3+2]*(1-k)+SLS.b*k;}}}
   pos.needsUpdate=true; geo.attributes.color.needsUpdate=true; geo.computeVertexNormals();
   for(const k in tubes){tubes[k].material.opacity=Math.min(1,cur[k].tint)*0.92; tubes[k].position.y=cur[k].lift*0.09; tubes[k].scale.y=1}
   wkeys.forEach((k,j)=>tintU.uT.value.setComponent(j,cur[k]?.tint||0));

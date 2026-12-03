@@ -31,6 +31,7 @@ def blur(a,s):  # separable gaussian in float
     return np.apply_along_axis(lambda v:np.convolve(np.pad(v,r,mode='edge'),k,'valid'),0,a)
 h=blur(np.clip(elev,0,None)/7000,R.get('smooth',1.0)).astype(np.float32)
 h.tofile('data/height.bin')
+if cfg.get('sea_level'): blur(elev,R.get('smooth',1.0)).astype(np.float32).tofile('data/elev.bin')   # 부호 있는 고도(미터) — 해수면 변화 장면용
 # ---- countries ----
 G={}
 for f in json.load(open('world50.json'))['features']: G[f['properties']['ADMIN']]=f['geometry']
