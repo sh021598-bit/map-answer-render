@@ -123,3 +123,6 @@ Dogger
 Bank
 Statue
 Liberty
+Pretoria
+Cape
+Town
