@@ -90,7 +90,8 @@ landw=np.asarray(lm).astype(np.float32)/255
 cw=np.asarray(lm.filter(ImageFilter.GaussianBlur(12))).astype(np.float32)/255
 hw=np.clip(we,0,None)/7000; gyy,gxx=np.gradient(hw); shade=np.clip(1+(-gxx-gyy)*60,0.75,1.25)
 hx=lambda h:np.array([int(h[i:i+2],16) for i in (1,3,5)],np.float32)
-L1,L2,L3,SD,SS=hx('#d8cdb8'),hx('#c2b49a'),hx('#efe9df'),hx('#0b1b33'),hx('#1d4f7a')
+SEA=cfg.get('sea') or {}   # 밝은 바다 (E18, 2026-12-07) — 세계 배경 텍스처도 같은 색
+L1,L2,L3,SD,SS=hx('#d8cdb8'),hx('#c2b49a'),hx('#efe9df'),hx(SEA.get('deep','#0b1b33')),hx(SEA.get('shallow','#1d4f7a'))
 hh=np.clip(hw*1.3,0,1)[...,None]
 landc=(L1+(L2-L1)*np.clip(hh*2,0,1)); landc=landc+(L3-landc)*np.clip((hh-0.45)*2,0,1); landc=landc*shade[...,None]
 seac=SD+(SS-SD)*(cw[...,None]*0.9)

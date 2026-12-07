@@ -1,0 +1,636 @@
+{
+ "id": "017-sa_capitals",
+ "title": "Why South Africa has three capitals",
+ "format": "E18-017",
+ "globe": false,
+ "tail": 0.3,
+ "bgm": "mystery",
+ "color0": true,
+ "sea": {
+  "deep": "#0f4c6e",
+  "shallow": "#2fa9b9",
+  "fog": "#0f4c6e",
+  "bg": "#0f4c6e"
+ },
+ "region": {
+  "lon": [
+   12,
+   36
+  ],
+  "lat": [
+   -36,
+   -16
+  ],
+  "nx": 800,
+  "smooth": 1.0
+ },
+ "countries": {
+  "sa": {
+   "admin": "South Africa",
+   "color": "#ff5a1f"
+  },
+  "lesotho": {
+   "admin": "Lesotho",
+   "color": "#f2c94c"
+  },
+  "namibia": {
+   "admin": "Namibia",
+   "color": "#f2c94c"
+  },
+  "botswana": {
+   "admin": "Botswana",
+   "color": "#f2c94c"
+  },
+  "zimbabwe": {
+   "admin": "Zimbabwe",
+   "color": "#f2c94c"
+  },
+  "mozambique": {
+   "admin": "Mozambique",
+   "color": "#f2c94c"
+  }
+ },
+ "borders": {},
+ "lines": [
+  [
+   "hook",
+   "Three capitals. One country."
+  ],
+  [
+   "sa",
+   "South Africa splits its government between three cities."
+  ],
+  [
+   "pres",
+   "The president works in Pretoria."
+  ],
+  [
+   "parl",
+   "Parliament meets in Cape Town, about thirteen hundred kilometers away."
+  ],
+  [
+   "court",
+   "And the top appeals court sits in Bloemfontein, in between.",
+   "And the top appeals court sits in Bloom-fon-tain, in between."
+  ],
+  [
+   "why",
+   "Why? In 1910, four colonies merged into one country.",
+   "Why? In nineteen ten, four colonies merged into one country."
+  ],
+  [
+   "boer",
+   "Two had been Boer republics, conquered by Britain just eight years earlier.",
+   "Two had been Boor republics, conquered by Britain just eight years earlier."
+  ],
+  [
+   "none",
+   "And none of them wanted to give up its capital."
+  ],
+  [
+   "split",
+   "So they split the power three ways."
+  ],
+  [
+   "today",
+   "People still argue about moving Parliament to Pretoria."
+  ],
+  [
+   "end",
+   "One capital or three: which makes more sense?"
+  ]
+ ],
+ "shots": {
+  "hook": [
+   [
+    24.5,
+    -29.0
+   ],
+   19,
+   58,
+   0
+  ],
+  "sa": [
+   [
+    24.5,
+    -29.0
+   ],
+   16,
+   55,
+   -6
+  ],
+  "pres": [
+   [
+    28.19,
+    -25.75
+   ],
+   7,
+   55,
+   8
+  ],
+  "parl": [
+   [
+    18.42,
+    -33.92
+   ],
+   8,
+   52,
+   -8
+  ],
+  "court": [
+   [
+    26.21,
+    -29.12
+   ],
+   8,
+   55,
+   6
+  ],
+  "why": [
+   [
+    24.5,
+    -29.0
+   ],
+   17,
+   56,
+   0
+  ],
+  "boer": [
+   [
+    25.5,
+    -29.0
+   ],
+   14,
+   54,
+   8
+  ],
+  "none": [
+   [
+    25.5,
+    -29.0
+   ],
+   13,
+   52,
+   -6
+  ],
+  "split": [
+   [
+    23.5,
+    -29.5
+   ],
+   15,
+   58,
+   0
+  ],
+  "today": [
+   [
+    23.3,
+    -29.8
+   ],
+   14,
+   50,
+   -8
+  ],
+  "end": [
+   [
+    24.5,
+    -29.0
+   ],
+   18,
+   58,
+   0
+  ]
+ },
+ "orbit": {
+  "hook": 5,
+  "pres": 5,
+  "parl": -5,
+  "court": 5,
+  "end": 5
+ },
+ "tint": {
+  "hook": {
+   "sa": 1,
+   "lesotho": 0.7,
+   "namibia": 0.7,
+   "botswana": 0.7,
+   "zimbabwe": 0.7,
+   "mozambique": 0.7
+  },
+  "sa": {
+   "sa": 1,
+   "lesotho": 0.7,
+   "namibia": 0.7,
+   "botswana": 0.7,
+   "zimbabwe": 0.7,
+   "mozambique": 0.7
+  },
+  "pres": {
+   "sa": 1,
+   "lesotho": 0.7,
+   "namibia": 0.7,
+   "botswana": 0.7,
+   "zimbabwe": 0.7,
+   "mozambique": 0.7
+  },
+  "parl": {
+   "sa": 1,
+   "lesotho": 0.7,
+   "namibia": 0.7,
+   "botswana": 0.7,
+   "zimbabwe": 0.7,
+   "mozambique": 0.7
+  },
+  "court": {
+   "sa": 1,
+   "lesotho": 0.7,
+   "namibia": 0.7,
+   "botswana": 0.7,
+   "zimbabwe": 0.7,
+   "mozambique": 0.7
+  },
+  "why": {
+   "sa": 1,
+   "lesotho": 0.7,
+   "namibia": 0.7,
+   "botswana": 0.7,
+   "zimbabwe": 0.7,
+   "mozambique": 0.7
+  },
+  "boer": {
+   "sa": 1,
+   "lesotho": 0.7,
+   "namibia": 0.7,
+   "botswana": 0.7,
+   "zimbabwe": 0.7,
+   "mozambique": 0.7
+  },
+  "none": {
+   "sa": 1,
+   "lesotho": 0.7,
+   "namibia": 0.7,
+   "botswana": 0.7,
+   "zimbabwe": 0.7,
+   "mozambique": 0.7
+  },
+  "split": {
+   "sa": 1,
+   "lesotho": 0.7,
+   "namibia": 0.7,
+   "botswana": 0.7,
+   "zimbabwe": 0.7,
+   "mozambique": 0.7
+  },
+  "today": {
+   "sa": 1,
+   "lesotho": 0.7,
+   "namibia": 0.7,
+   "botswana": 0.7,
+   "zimbabwe": 0.7,
+   "mozambique": 0.7
+  },
+  "end": {
+   "sa": 1,
+   "lesotho": 0.7,
+   "namibia": 0.7,
+   "botswana": 0.7,
+   "zimbabwe": 0.7,
+   "mozambique": 0.7
+  }
+ },
+ "lift": {},
+ "exaggerate": {
+  "hook": 1.6,
+  "sa": 1.6,
+  "pres": 1.6,
+  "parl": 1.6,
+  "court": 1.6,
+  "why": 1.6,
+  "boer": 1.6,
+  "none": 1.6,
+  "split": 1.6,
+  "today": 1.6,
+  "end": 1.6
+ },
+ "badges": {},
+ "big": {
+  "hook": [
+   "3 CAPITALS",
+   "1 COUNTRY"
+  ],
+  "pres": [
+   "PRETORIA",
+   "PRESIDENT"
+  ],
+  "parl": [
+   "CAPE TOWN",
+   "PARLIAMENT"
+  ],
+  "court": [
+   "BLOEMFONTEIN",
+   "TOP APPEALS COURT"
+  ],
+  "why": [
+   "1910",
+   "4 COLONIES"
+  ],
+  "split": [
+   "POWER",
+   "SPLIT 3 WAYS"
+  ]
+ },
+ "labels": {
+  "hook": [
+   [
+    "SOUTH AFRICA",
+    23.5,
+    -30.6,
+    0.9
+   ]
+  ],
+  "sa": [
+   [
+    "PRETORIA",
+    28.19,
+    -25.2,
+    0.45
+   ],
+   [
+    "BLOEMFONTEIN",
+    26.21,
+    -28.55,
+    0.45
+   ],
+   [
+    "CAPE TOWN",
+    19.4,
+    -33.4,
+    0.45
+   ]
+  ],
+  "pres": [
+   [
+    "PRETORIA",
+    28.19,
+    -25.3,
+    0.35
+   ]
+  ],
+  "parl": [
+   [
+    "CAPE TOWN",
+    18.9,
+    -33.5,
+    0.35
+   ]
+  ],
+  "court": [
+   [
+    "BLOEMFONTEIN",
+    26.21,
+    -28.7,
+    0.35
+   ]
+  ],
+  "split": [
+   [
+    "PRETORIA",
+    28.19,
+    -25.2,
+    0.45
+   ],
+   [
+    "BLOEMFONTEIN",
+    26.21,
+    -28.55,
+    0.45
+   ],
+   [
+    "CAPE TOWN",
+    19.4,
+    -33.4,
+    0.45
+   ]
+  ],
+  "end": [
+   [
+    "SOUTH AFRICA",
+    23.5,
+    -30.6,
+    0.9
+   ]
+  ]
+ },
+ "endcard": [
+  "THE MAP ANSWER",
+  "SUBSCRIBE FOR THE NEXT MAP"
+ ],
+ "props": [
+  {
+   "type": "flags",
+   "scene": "hook",
+   "flag": "#ffc83d",
+   "at": [
+    [
+     28.19,
+     -25.75
+    ],
+    [
+     26.21,
+     -29.12
+    ],
+    [
+     18.42,
+     -33.92
+    ]
+   ],
+   "from": 0.2,
+   "size": 3.5
+  },
+  {
+   "type": "trace",
+   "scene": "hook",
+   "country": "sa",
+   "dur": 1.6,
+   "color": "#ffffff"
+  },
+  {
+   "type": "flags",
+   "scene": "sa",
+   "flag": "#ffc83d",
+   "at": [
+    [
+     28.19,
+     -25.75
+    ],
+    [
+     26.21,
+     -29.12
+    ],
+    [
+     18.42,
+     -33.92
+    ]
+   ],
+   "from": 0.0,
+   "size": 3.5
+  },
+  {
+   "type": "houses",
+   "scene": "pres",
+   "at": [
+    [
+     28.15,
+     -25.72
+    ],
+    [
+     28.25,
+     -25.78
+    ],
+    [
+     28.12,
+     -25.8
+    ]
+   ],
+   "from": 0.4,
+   "size": 2.5
+  },
+  {
+   "type": "span",
+   "scene": "parl",
+   "a": [
+    28.19,
+    -25.75
+   ],
+   "b": [
+    18.42,
+    -33.92
+   ],
+   "from": 0.6,
+   "dur": 1.6,
+   "h": 0.06,
+   "arc": 0.6
+  },
+  {
+   "type": "houses",
+   "scene": "court",
+   "at": [
+    [
+     26.17,
+     -29.1
+    ],
+    [
+     26.26,
+     -29.15
+    ]
+   ],
+   "from": 0.4,
+   "size": 2.5
+  },
+  {
+   "type": "trace",
+   "scene": "why",
+   "country": "sa",
+   "dur": 1.6,
+   "color": "#ffffff"
+  },
+  {
+   "type": "flags",
+   "scene": "boer",
+   "flag": "uk",
+   "at": [
+    [
+     18.42,
+     -33.92
+    ],
+    [
+     30.38,
+     -29.6
+    ]
+   ],
+   "from": 0.3,
+   "size": 3.5
+  },
+  {
+   "type": "flags",
+   "scene": "boer",
+   "flag": "#2e8b57",
+   "at": [
+    [
+     28.19,
+     -25.75
+    ],
+    [
+     26.21,
+     -29.12
+    ]
+   ],
+   "from": 1.4,
+   "size": 3.5
+  },
+  {
+   "type": "qmark",
+   "scene": "none",
+   "at": [
+    24.5,
+    -29.0
+   ],
+   "size": 1.4
+  },
+  {
+   "type": "flags",
+   "scene": "split",
+   "flag": "#ffc83d",
+   "at": [
+    [
+     28.19,
+     -25.75
+    ],
+    [
+     26.21,
+     -29.12
+    ],
+    [
+     18.42,
+     -33.92
+    ]
+   ],
+   "from": 0.2,
+   "size": 3.5
+  },
+  {
+   "type": "span",
+   "scene": "today",
+   "a": [
+    18.42,
+    -33.92
+   ],
+   "b": [
+    28.19,
+    -25.75
+   ],
+   "from": 0.4,
+   "dur": 1.6,
+   "h": 0.06,
+   "arc": 0.6
+  },
+  {
+   "type": "qmark",
+   "scene": "end",
+   "at": [
+    24.5,
+    -29.0
+   ],
+   "size": 1.4
+  }
+ ],
+ "cards": [],
+ "sfx": [
+  [
+   "hook",
+   0.3,
+   "whoosh"
+  ]
+ ],
+ "fog_add": 0
+}
