@@ -126,3 +126,5 @@ Liberty
 Pretoria
 Cape
 Town
+China
+India
