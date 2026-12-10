@@ -1,0 +1,5236 @@
+{
+ "id": "018-true_size_africa",
+ "title": "The real size of Africa",
+ "format": "E18-D2",
+ "globe": false,
+ "tail": 0.3,
+ "bgm": "epic",
+ "color0": true,
+ "sea": {
+  "deep": "#0f4c6e",
+  "shallow": "#2fa9b9",
+  "fog": "#0f4c6e",
+  "bg": "#0f4c6e"
+ },
+ "region": {
+  "lon": [
+   -22,
+   58
+  ],
+  "lat": [
+   -38,
+   40
+  ],
+  "nx": 800,
+  "smooth": 1.0
+ },
+ "countries": {
+  "czimbabwe": {
+   "admin": "Zimbabwe",
+   "color": "#ff8a3d"
+  },
+  "czambia": {
+   "admin": "Zambia",
+   "color": "#ff8a3d"
+  },
+  "cuganda": {
+   "admin": "Uganda",
+   "color": "#ff8a3d"
+  },
+  "ctunisia": {
+   "admin": "Tunisia",
+   "color": "#ff8a3d"
+  },
+  "ctogo": {
+   "admin": "Togo",
+   "color": "#ff8a3d"
+  },
+  "cunitedrepublic": {
+   "admin": "United Republic of Tanzania",
+   "color": "#ff8a3d"
+  },
+  "ceswatini": {
+   "admin": "eSwatini",
+   "color": "#ff8a3d"
+  },
+  "csouthsudan": {
+   "admin": "South Sudan",
+   "color": "#ff8a3d"
+  },
+  "csudan": {
+   "admin": "Sudan",
+   "color": "#ff8a3d"
+  },
+  "csouthafrica": {
+   "admin": "South Africa",
+   "color": "#ff8a3d"
+  },
+  "csomalia": {
+   "admin": "Somalia",
+   "color": "#ff8a3d"
+  },
+  "csomaliland": {
+   "admin": "Somaliland",
+   "color": "#ff8a3d"
+  },
+  "csierraleone": {
+   "admin": "Sierra Leone",
+   "color": "#ff8a3d"
+  },
+  "csenegal": {
+   "admin": "Senegal",
+   "color": "#ff8a3d"
+  },
+  "cs\u00e3otom\u00e9andprin": {
+   "admin": "S\u00e3o Tom\u00e9 and Principe",
+   "color": "#ff8a3d"
+  },
+  "crwanda": {
+   "admin": "Rwanda",
+   "color": "#ff8a3d"
+  },
+  "cnigeria": {
+   "admin": "Nigeria",
+   "color": "#ff8a3d"
+  },
+  "cniger": {
+   "admin": "Niger",
+   "color": "#ff8a3d"
+  },
+  "cnamibia": {
+   "admin": "Namibia",
+   "color": "#ff8a3d"
+  },
+  "cmozambique": {
+   "admin": "Mozambique",
+   "color": "#ff8a3d"
+  },
+  "cmorocco": {
+   "admin": "Morocco",
+   "color": "#ff8a3d"
+  },
+  "cwesternsahara": {
+   "admin": "Western Sahara",
+   "color": "#ff8a3d"
+  },
+  "cmauritania": {
+   "admin": "Mauritania",
+   "color": "#ff8a3d"
+  },
+  "cmali": {
+   "admin": "Mali",
+   "color": "#ff8a3d"
+  },
+  "cmalawi": {
+   "admin": "Malawi",
+   "color": "#ff8a3d"
+  },
+  "cmadagascar": {
+   "admin": "Madagascar",
+   "color": "#ff8a3d"
+  },
+  "clibya": {
+   "admin": "Libya",
+   "color": "#ff8a3d"
+  },
+  "cliberia": {
+   "admin": "Liberia",
+   "color": "#ff8a3d"
+  },
+  "clesotho": {
+   "admin": "Lesotho",
+   "color": "#ff8a3d"
+  },
+  "ckenya": {
+   "admin": "Kenya",
+   "color": "#ff8a3d"
+  },
+  "cguineabissau": {
+   "admin": "Guinea-Bissau",
+   "color": "#ff8a3d"
+  },
+  "cguinea": {
+   "admin": "Guinea",
+   "color": "#ff8a3d"
+  },
+  "cghana": {
+   "admin": "Ghana",
+   "color": "#ff8a3d"
+  },
+  "cgambia": {
+   "admin": "Gambia",
+   "color": "#ff8a3d"
+  },
+  "cgabon": {
+   "admin": "Gabon",
+   "color": "#ff8a3d"
+  },
+  "cethiopia": {
+   "admin": "Ethiopia",
+   "color": "#ff8a3d"
+  },
+  "ceritrea": {
+   "admin": "Eritrea",
+   "color": "#ff8a3d"
+  },
+  "cequatorialguin": {
+   "admin": "Equatorial Guinea",
+   "color": "#ff8a3d"
+  },
+  "cegypt": {
+   "admin": "Egypt",
+   "color": "#ff8a3d"
+  },
+  "cdjibouti": {
+   "admin": "Djibouti",
+   "color": "#ff8a3d"
+  },
+  "civorycoast": {
+   "admin": "Ivory Coast",
+   "color": "#ff8a3d"
+  },
+  "cdemocraticrepu": {
+   "admin": "Democratic Republic of the Congo",
+   "color": "#ff8a3d"
+  },
+  "crepublicofthec": {
+   "admin": "Republic of the Congo",
+   "color": "#ff8a3d"
+  },
+  "ccomoros": {
+   "admin": "Comoros",
+   "color": "#ff8a3d"
+  },
+  "cchad": {
+   "admin": "Chad",
+   "color": "#ff8a3d"
+  },
+  "ccentralafrican": {
+   "admin": "Central African Republic",
+   "color": "#ff8a3d"
+  },
+  "ccaboverde": {
+   "admin": "Cabo Verde",
+   "color": "#ff8a3d"
+  },
+  "ccameroon": {
+   "admin": "Cameroon",
+   "color": "#ff8a3d"
+  },
+  "cburundi": {
+   "admin": "Burundi",
+   "color": "#ff8a3d"
+  },
+  "cburkinafaso": {
+   "admin": "Burkina Faso",
+   "color": "#ff8a3d"
+  },
+  "cbotswana": {
+   "admin": "Botswana",
+   "color": "#ff8a3d"
+  },
+  "cbenin": {
+   "admin": "Benin",
+   "color": "#ff8a3d"
+  },
+  "cangola": {
+   "admin": "Angola",
+   "color": "#ff8a3d"
+  },
+  "calgeria": {
+   "admin": "Algeria",
+   "color": "#ff8a3d"
+  }
+ },
+ "borders": {},
+ "lines": [
+  [
+   "hook",
+   "This is the lower 48, at true size, on Africa.",
+   "This is the lower forty-eight, at true size, on Africa."
+  ],
+  [
+   "fit",
+   "Africa could hold them almost four times."
+  ],
+  [
+   "china",
+   "Now drop in China: another 3.7 million square miles.",
+   "Now drop in China: another three point seven million square miles."
+  ],
+  [
+   "india",
+   "Then India: 1.3 million more.",
+   "Then India: one point three million more."
+  ],
+  [
+   "room",
+   "Three giant countries, and Africa still has room left over."
+  ],
+  [
+   "why",
+   "So why does Africa look small? The classic world map stretches land near the poles."
+  ],
+  [
+   "grl",
+   "On it, Greenland looks as big as Africa. Africa is fourteen times bigger."
+  ],
+  [
+   "end",
+   "Bigger than you pictured, or about what you expected?"
+  ]
+ ],
+ "shots": {
+  "hook": [
+   [
+    15,
+    4
+   ],
+   40,
+   58,
+   0
+  ],
+  "fit": [
+   [
+    12,
+    17
+   ],
+   32,
+   55,
+   -6
+  ],
+  "china": [
+   [
+    24,
+    4
+   ],
+   36,
+   55,
+   6
+  ],
+  "india": [
+   [
+    24,
+    -12
+   ],
+   34,
+   55,
+   -6
+  ],
+  "room": [
+   [
+    18,
+    2
+   ],
+   42,
+   58,
+   0
+  ],
+  "why": [
+   [
+    18,
+    2
+   ],
+   46,
+   60,
+   4
+  ],
+  "grl": [
+   [
+    20,
+    3
+   ],
+   28,
+   55,
+   0
+  ],
+  "end": [
+   [
+    18,
+    2
+   ],
+   42,
+   58,
+   0
+  ]
+ },
+ "orbit": {
+  "hook": 5,
+  "fit": -5,
+  "china": 5,
+  "india": -5,
+  "room": 5,
+  "why": 5,
+  "grl": -5,
+  "end": 5
+ },
+ "tint": {
+  "hook": {
+   "czimbabwe": 1,
+   "czambia": 1,
+   "cuganda": 1,
+   "ctunisia": 1,
+   "ctogo": 1,
+   "cunitedrepublic": 1,
+   "ceswatini": 1,
+   "csouthsudan": 1,
+   "csudan": 1,
+   "csouthafrica": 1,
+   "csomalia": 1,
+   "csomaliland": 1,
+   "csierraleone": 1,
+   "csenegal": 1,
+   "cs\u00e3otom\u00e9andprin": 1,
+   "crwanda": 1,
+   "cnigeria": 1,
+   "cniger": 1,
+   "cnamibia": 1,
+   "cmozambique": 1,
+   "cmorocco": 1,
+   "cwesternsahara": 1,
+   "cmauritania": 1,
+   "cmali": 1,
+   "cmalawi": 1,
+   "cmadagascar": 1,
+   "clibya": 1,
+   "cliberia": 1,
+   "clesotho": 1,
+   "ckenya": 1,
+   "cguineabissau": 1,
+   "cguinea": 1,
+   "cghana": 1,
+   "cgambia": 1,
+   "cgabon": 1,
+   "cethiopia": 1,
+   "ceritrea": 1,
+   "cequatorialguin": 1,
+   "cegypt": 1,
+   "cdjibouti": 1,
+   "civorycoast": 1,
+   "cdemocraticrepu": 1,
+   "crepublicofthec": 1,
+   "ccomoros": 1,
+   "cchad": 1,
+   "ccentralafrican": 1,
+   "ccaboverde": 1,
+   "ccameroon": 1,
+   "cburundi": 1,
+   "cburkinafaso": 1,
+   "cbotswana": 1,
+   "cbenin": 1,
+   "cangola": 1,
+   "calgeria": 1
+  },
+  "fit": {
+   "czimbabwe": 1,
+   "czambia": 1,
+   "cuganda": 1,
+   "ctunisia": 1,
+   "ctogo": 1,
+   "cunitedrepublic": 1,
+   "ceswatini": 1,
+   "csouthsudan": 1,
+   "csudan": 1,
+   "csouthafrica": 1,
+   "csomalia": 1,
+   "csomaliland": 1,
+   "csierraleone": 1,
+   "csenegal": 1,
+   "cs\u00e3otom\u00e9andprin": 1,
+   "crwanda": 1,
+   "cnigeria": 1,
+   "cniger": 1,
+   "cnamibia": 1,
+   "cmozambique": 1,
+   "cmorocco": 1,
+   "cwesternsahara": 1,
+   "cmauritania": 1,
+   "cmali": 1,
+   "cmalawi": 1,
+   "cmadagascar": 1,
+   "clibya": 1,
+   "cliberia": 1,
+   "clesotho": 1,
+   "ckenya": 1,
+   "cguineabissau": 1,
+   "cguinea": 1,
+   "cghana": 1,
+   "cgambia": 1,
+   "cgabon": 1,
+   "cethiopia": 1,
+   "ceritrea": 1,
+   "cequatorialguin": 1,
+   "cegypt": 1,
+   "cdjibouti": 1,
+   "civorycoast": 1,
+   "cdemocraticrepu": 1,
+   "crepublicofthec": 1,
+   "ccomoros": 1,
+   "cchad": 1,
+   "ccentralafrican": 1,
+   "ccaboverde": 1,
+   "ccameroon": 1,
+   "cburundi": 1,
+   "cburkinafaso": 1,
+   "cbotswana": 1,
+   "cbenin": 1,
+   "cangola": 1,
+   "calgeria": 1
+  },
+  "china": {
+   "czimbabwe": 1,
+   "czambia": 1,
+   "cuganda": 1,
+   "ctunisia": 1,
+   "ctogo": 1,
+   "cunitedrepublic": 1,
+   "ceswatini": 1,
+   "csouthsudan": 1,
+   "csudan": 1,
+   "csouthafrica": 1,
+   "csomalia": 1,
+   "csomaliland": 1,
+   "csierraleone": 1,
+   "csenegal": 1,
+   "cs\u00e3otom\u00e9andprin": 1,
+   "crwanda": 1,
+   "cnigeria": 1,
+   "cniger": 1,
+   "cnamibia": 1,
+   "cmozambique": 1,
+   "cmorocco": 1,
+   "cwesternsahara": 1,
+   "cmauritania": 1,
+   "cmali": 1,
+   "cmalawi": 1,
+   "cmadagascar": 1,
+   "clibya": 1,
+   "cliberia": 1,
+   "clesotho": 1,
+   "ckenya": 1,
+   "cguineabissau": 1,
+   "cguinea": 1,
+   "cghana": 1,
+   "cgambia": 1,
+   "cgabon": 1,
+   "cethiopia": 1,
+   "ceritrea": 1,
+   "cequatorialguin": 1,
+   "cegypt": 1,
+   "cdjibouti": 1,
+   "civorycoast": 1,
+   "cdemocraticrepu": 1,
+   "crepublicofthec": 1,
+   "ccomoros": 1,
+   "cchad": 1,
+   "ccentralafrican": 1,
+   "ccaboverde": 1,
+   "ccameroon": 1,
+   "cburundi": 1,
+   "cburkinafaso": 1,
+   "cbotswana": 1,
+   "cbenin": 1,
+   "cangola": 1,
+   "calgeria": 1
+  },
+  "india": {
+   "czimbabwe": 1,
+   "czambia": 1,
+   "cuganda": 1,
+   "ctunisia": 1,
+   "ctogo": 1,
+   "cunitedrepublic": 1,
+   "ceswatini": 1,
+   "csouthsudan": 1,
+   "csudan": 1,
+   "csouthafrica": 1,
+   "csomalia": 1,
+   "csomaliland": 1,
+   "csierraleone": 1,
+   "csenegal": 1,
+   "cs\u00e3otom\u00e9andprin": 1,
+   "crwanda": 1,
+   "cnigeria": 1,
+   "cniger": 1,
+   "cnamibia": 1,
+   "cmozambique": 1,
+   "cmorocco": 1,
+   "cwesternsahara": 1,
+   "cmauritania": 1,
+   "cmali": 1,
+   "cmalawi": 1,
+   "cmadagascar": 1,
+   "clibya": 1,
+   "cliberia": 1,
+   "clesotho": 1,
+   "ckenya": 1,
+   "cguineabissau": 1,
+   "cguinea": 1,
+   "cghana": 1,
+   "cgambia": 1,
+   "cgabon": 1,
+   "cethiopia": 1,
+   "ceritrea": 1,
+   "cequatorialguin": 1,
+   "cegypt": 1,
+   "cdjibouti": 1,
+   "civorycoast": 1,
+   "cdemocraticrepu": 1,
+   "crepublicofthec": 1,
+   "ccomoros": 1,
+   "cchad": 1,
+   "ccentralafrican": 1,
+   "ccaboverde": 1,
+   "ccameroon": 1,
+   "cburundi": 1,
+   "cburkinafaso": 1,
+   "cbotswana": 1,
+   "cbenin": 1,
+   "cangola": 1,
+   "calgeria": 1
+  },
+  "room": {
+   "czimbabwe": 1,
+   "czambia": 1,
+   "cuganda": 1,
+   "ctunisia": 1,
+   "ctogo": 1,
+   "cunitedrepublic": 1,
+   "ceswatini": 1,
+   "csouthsudan": 1,
+   "csudan": 1,
+   "csouthafrica": 1,
+   "csomalia": 1,
+   "csomaliland": 1,
+   "csierraleone": 1,
+   "csenegal": 1,
+   "cs\u00e3otom\u00e9andprin": 1,
+   "crwanda": 1,
+   "cnigeria": 1,
+   "cniger": 1,
+   "cnamibia": 1,
+   "cmozambique": 1,
+   "cmorocco": 1,
+   "cwesternsahara": 1,
+   "cmauritania": 1,
+   "cmali": 1,
+   "cmalawi": 1,
+   "cmadagascar": 1,
+   "clibya": 1,
+   "cliberia": 1,
+   "clesotho": 1,
+   "ckenya": 1,
+   "cguineabissau": 1,
+   "cguinea": 1,
+   "cghana": 1,
+   "cgambia": 1,
+   "cgabon": 1,
+   "cethiopia": 1,
+   "ceritrea": 1,
+   "cequatorialguin": 1,
+   "cegypt": 1,
+   "cdjibouti": 1,
+   "civorycoast": 1,
+   "cdemocraticrepu": 1,
+   "crepublicofthec": 1,
+   "ccomoros": 1,
+   "cchad": 1,
+   "ccentralafrican": 1,
+   "ccaboverde": 1,
+   "ccameroon": 1,
+   "cburundi": 1,
+   "cburkinafaso": 1,
+   "cbotswana": 1,
+   "cbenin": 1,
+   "cangola": 1,
+   "calgeria": 1
+  },
+  "why": {
+   "czimbabwe": 1,
+   "czambia": 1,
+   "cuganda": 1,
+   "ctunisia": 1,
+   "ctogo": 1,
+   "cunitedrepublic": 1,
+   "ceswatini": 1,
+   "csouthsudan": 1,
+   "csudan": 1,
+   "csouthafrica": 1,
+   "csomalia": 1,
+   "csomaliland": 1,
+   "csierraleone": 1,
+   "csenegal": 1,
+   "cs\u00e3otom\u00e9andprin": 1,
+   "crwanda": 1,
+   "cnigeria": 1,
+   "cniger": 1,
+   "cnamibia": 1,
+   "cmozambique": 1,
+   "cmorocco": 1,
+   "cwesternsahara": 1,
+   "cmauritania": 1,
+   "cmali": 1,
+   "cmalawi": 1,
+   "cmadagascar": 1,
+   "clibya": 1,
+   "cliberia": 1,
+   "clesotho": 1,
+   "ckenya": 1,
+   "cguineabissau": 1,
+   "cguinea": 1,
+   "cghana": 1,
+   "cgambia": 1,
+   "cgabon": 1,
+   "cethiopia": 1,
+   "ceritrea": 1,
+   "cequatorialguin": 1,
+   "cegypt": 1,
+   "cdjibouti": 1,
+   "civorycoast": 1,
+   "cdemocraticrepu": 1,
+   "crepublicofthec": 1,
+   "ccomoros": 1,
+   "cchad": 1,
+   "ccentralafrican": 1,
+   "ccaboverde": 1,
+   "ccameroon": 1,
+   "cburundi": 1,
+   "cburkinafaso": 1,
+   "cbotswana": 1,
+   "cbenin": 1,
+   "cangola": 1,
+   "calgeria": 1
+  },
+  "grl": {
+   "czimbabwe": 1,
+   "czambia": 1,
+   "cuganda": 1,
+   "ctunisia": 1,
+   "ctogo": 1,
+   "cunitedrepublic": 1,
+   "ceswatini": 1,
+   "csouthsudan": 1,
+   "csudan": 1,
+   "csouthafrica": 1,
+   "csomalia": 1,
+   "csomaliland": 1,
+   "csierraleone": 1,
+   "csenegal": 1,
+   "cs\u00e3otom\u00e9andprin": 1,
+   "crwanda": 1,
+   "cnigeria": 1,
+   "cniger": 1,
+   "cnamibia": 1,
+   "cmozambique": 1,
+   "cmorocco": 1,
+   "cwesternsahara": 1,
+   "cmauritania": 1,
+   "cmali": 1,
+   "cmalawi": 1,
+   "cmadagascar": 1,
+   "clibya": 1,
+   "cliberia": 1,
+   "clesotho": 1,
+   "ckenya": 1,
+   "cguineabissau": 1,
+   "cguinea": 1,
+   "cghana": 1,
+   "cgambia": 1,
+   "cgabon": 1,
+   "cethiopia": 1,
+   "ceritrea": 1,
+   "cequatorialguin": 1,
+   "cegypt": 1,
+   "cdjibouti": 1,
+   "civorycoast": 1,
+   "cdemocraticrepu": 1,
+   "crepublicofthec": 1,
+   "ccomoros": 1,
+   "cchad": 1,
+   "ccentralafrican": 1,
+   "ccaboverde": 1,
+   "ccameroon": 1,
+   "cburundi": 1,
+   "cburkinafaso": 1,
+   "cbotswana": 1,
+   "cbenin": 1,
+   "cangola": 1,
+   "calgeria": 1
+  },
+  "end": {
+   "czimbabwe": 1,
+   "czambia": 1,
+   "cuganda": 1,
+   "ctunisia": 1,
+   "ctogo": 1,
+   "cunitedrepublic": 1,
+   "ceswatini": 1,
+   "csouthsudan": 1,
+   "csudan": 1,
+   "csouthafrica": 1,
+   "csomalia": 1,
+   "csomaliland": 1,
+   "csierraleone": 1,
+   "csenegal": 1,
+   "cs\u00e3otom\u00e9andprin": 1,
+   "crwanda": 1,
+   "cnigeria": 1,
+   "cniger": 1,
+   "cnamibia": 1,
+   "cmozambique": 1,
+   "cmorocco": 1,
+   "cwesternsahara": 1,
+   "cmauritania": 1,
+   "cmali": 1,
+   "cmalawi": 1,
+   "cmadagascar": 1,
+   "clibya": 1,
+   "cliberia": 1,
+   "clesotho": 1,
+   "ckenya": 1,
+   "cguineabissau": 1,
+   "cguinea": 1,
+   "cghana": 1,
+   "cgambia": 1,
+   "cgabon": 1,
+   "cethiopia": 1,
+   "ceritrea": 1,
+   "cequatorialguin": 1,
+   "cegypt": 1,
+   "cdjibouti": 1,
+   "civorycoast": 1,
+   "cdemocraticrepu": 1,
+   "crepublicofthec": 1,
+   "ccomoros": 1,
+   "cchad": 1,
+   "ccentralafrican": 1,
+   "ccaboverde": 1,
+   "ccameroon": 1,
+   "cburundi": 1,
+   "cburkinafaso": 1,
+   "cbotswana": 1,
+   "cbenin": 1,
+   "cangola": 1,
+   "calgeria": 1
+  }
+ },
+ "lift": {},
+ "exaggerate": {
+  "hook": 1.6,
+  "fit": 1.6,
+  "china": 1.6,
+  "india": 1.6,
+  "room": 1.6,
+  "why": 1.6,
+  "grl": 1.6,
+  "end": 1.6
+ },
+ "badges": {},
+ "big": {
+  "hook": [
+   "TRUE SIZE",
+   "USA ON AFRICA"
+  ],
+  "fit": [
+   "AFRICA",
+   "ALMOST 4X"
+  ],
+  "china": [
+   "+ CHINA",
+   "3.7M SQ MI"
+  ],
+  "india": [
+   "+ INDIA",
+   "1.3M SQ MI"
+  ],
+  "room": [
+   "STILL",
+   "ROOM LEFT"
+  ],
+  "why": [
+   "MAPS",
+   "STRETCH"
+  ],
+  "grl": [
+   "AFRICA",
+   "14X GREENLAND"
+  ]
+ },
+ "labels": {
+  "hook": [
+   [
+    "USA",
+    8,
+    24,
+    1.3
+   ],
+   [
+    "AFRICA",
+    22,
+    -8,
+    1.3
+   ]
+  ],
+  "fit": [
+   [
+    "USA",
+    8,
+    24,
+    1.3
+   ]
+  ],
+  "china": [
+   [
+    "USA",
+    8,
+    24,
+    1.1
+   ],
+   [
+    "CHINA",
+    27,
+    2,
+    1.3
+   ]
+  ],
+  "india": [
+   [
+    "USA",
+    8,
+    24,
+    1.1
+   ],
+   [
+    "CHINA",
+    27,
+    4,
+    1.1
+   ],
+   [
+    "INDIA",
+    26,
+    -20,
+    1.3
+   ]
+  ],
+  "grl": [
+   [
+    "GREENLAND",
+    20,
+    3,
+    1.2
+   ]
+  ],
+  "end": [
+   [
+    "AFRICA",
+    22,
+    -30,
+    1.3
+   ]
+  ]
+ },
+ "endcard": [
+  "THE MAP ANSWER",
+  "SUBSCRIBE FOR THE NEXT MAP"
+ ],
+ "props": [
+  {
+   "type": "dateline",
+   "scene": "hook",
+   "path": [
+    [
+     23.177,
+     29.116
+    ],
+    [
+     26.624,
+     30.312
+    ],
+    [
+     28.474,
+     31.535
+    ],
+    [
+     28.995,
+     29.983
+    ],
+    [
+     28.629,
+     28.981
+    ],
+    [
+     27.633,
+     28.493
+    ],
+    [
+     26.592,
+     27.327
+    ],
+    [
+     27.133,
+     26.523
+    ],
+    [
+     25.82,
+     25.65
+    ],
+    [
+     24.189,
+     24.624
+    ],
+    [
+     23.152,
+     23.432
+    ],
+    [
+     23.466,
+     22.522
+    ],
+    [
+     22.806,
+     22.427
+    ],
+    [
+     22.514,
+     23.171
+    ],
+    [
+     22.211,
+     23.187
+    ],
+    [
+     21.939,
+     22.3
+    ],
+    [
+     22.321,
+     21.714
+    ],
+    [
+     22.354,
+     21.104
+    ],
+    [
+     22.839,
+     20.536
+    ],
+    [
+     22.853,
+     19.753
+    ],
+    [
+     22.009,
+     19.16
+    ],
+    [
+     21.274,
+     17.871
+    ],
+    [
+     19.176,
+     16.173
+    ],
+    [
+     18.589,
+     15.351
+    ],
+    [
+     19.401,
+     11.788
+    ],
+    [
+     19.676,
+     9.291
+    ],
+    [
+     18.029,
+     10.687
+    ],
+    [
+     17.291,
+     11.616
+    ],
+    [
+     14.745,
+     13.849
+    ],
+    [
+     13.28,
+     14.073
+    ],
+    [
+     11.202,
+     13.828
+    ],
+    [
+     11.174,
+     13.336
+    ],
+    [
+     10.691,
+     13.167
+    ],
+    [
+     8.979,
+     13.434
+    ],
+    [
+     6.616,
+     13.37
+    ],
+    [
+     5.012,
+     12.239
+    ],
+    [
+     4.063,
+     10.965
+    ],
+    [
+     2.394,
+     10.747
+    ],
+    [
+     0.566,
+     13.734
+    ],
+    [
+     -2.235,
+     14.278
+    ],
+    [
+     -7.764,
+     15.956
+    ],
+    [
+     -13.816,
+     19.083
+    ],
+    [
+     -16.19,
+     21.597
+    ],
+    [
+     -16.567,
+     23.826
+    ],
+    [
+     -17.133,
+     24.216
+    ],
+    [
+     -17.395,
+     27.994
+    ],
+    [
+     -15.941,
+     32.071
+    ],
+    [
+     -16.302,
+     33.591
+    ],
+    [
+     -15.362,
+     33.125
+    ],
+    [
+     -15.123,
+     32.955
+    ],
+    [
+     -14.598,
+     33.785
+    ],
+    [
+     -14.665,
+     34.69
+    ],
+    [
+     -3.327,
+     33.298
+    ],
+    [
+     7.019,
+     33.062
+    ],
+    [
+     9.561,
+     31.773
+    ],
+    [
+     13.828,
+     31.147
+    ],
+    [
+     15.982,
+     29.555
+    ],
+    [
+     17.278,
+     25.558
+    ],
+    [
+     21.38,
+     27.613
+    ],
+    [
+     23.177,
+     29.116
+    ]
+   ],
+   "from": 0.0,
+   "dur": 0.01,
+   "h": 0.0005,
+   "size": 12,
+   "drape": 0.015,
+   "color": "#ffffff"
+  },
+  {
+   "type": "dateline",
+   "scene": "fit",
+   "path": [
+    [
+     23.177,
+     29.116
+    ],
+    [
+     26.624,
+     30.312
+    ],
+    [
+     28.474,
+     31.535
+    ],
+    [
+     28.995,
+     29.983
+    ],
+    [
+     28.629,
+     28.981
+    ],
+    [
+     27.633,
+     28.493
+    ],
+    [
+     26.592,
+     27.327
+    ],
+    [
+     27.133,
+     26.523
+    ],
+    [
+     25.82,
+     25.65
+    ],
+    [
+     24.189,
+     24.624
+    ],
+    [
+     23.152,
+     23.432
+    ],
+    [
+     23.466,
+     22.522
+    ],
+    [
+     22.806,
+     22.427
+    ],
+    [
+     22.514,
+     23.171
+    ],
+    [
+     22.211,
+     23.187
+    ],
+    [
+     21.939,
+     22.3
+    ],
+    [
+     22.321,
+     21.714
+    ],
+    [
+     22.354,
+     21.104
+    ],
+    [
+     22.839,
+     20.536
+    ],
+    [
+     22.853,
+     19.753
+    ],
+    [
+     22.009,
+     19.16
+    ],
+    [
+     21.274,
+     17.871
+    ],
+    [
+     19.176,
+     16.173
+    ],
+    [
+     18.589,
+     15.351
+    ],
+    [
+     19.401,
+     11.788
+    ],
+    [
+     19.676,
+     9.291
+    ],
+    [
+     18.029,
+     10.687
+    ],
+    [
+     17.291,
+     11.616
+    ],
+    [
+     14.745,
+     13.849
+    ],
+    [
+     13.28,
+     14.073
+    ],
+    [
+     11.202,
+     13.828
+    ],
+    [
+     11.174,
+     13.336
+    ],
+    [
+     10.691,
+     13.167
+    ],
+    [
+     8.979,
+     13.434
+    ],
+    [
+     6.616,
+     13.37
+    ],
+    [
+     5.012,
+     12.239
+    ],
+    [
+     4.063,
+     10.965
+    ],
+    [
+     2.394,
+     10.747
+    ],
+    [
+     0.566,
+     13.734
+    ],
+    [
+     -2.235,
+     14.278
+    ],
+    [
+     -7.764,
+     15.956
+    ],
+    [
+     -13.816,
+     19.083
+    ],
+    [
+     -16.19,
+     21.597
+    ],
+    [
+     -16.567,
+     23.826
+    ],
+    [
+     -17.133,
+     24.216
+    ],
+    [
+     -17.395,
+     27.994
+    ],
+    [
+     -15.941,
+     32.071
+    ],
+    [
+     -16.302,
+     33.591
+    ],
+    [
+     -15.362,
+     33.125
+    ],
+    [
+     -15.123,
+     32.955
+    ],
+    [
+     -14.598,
+     33.785
+    ],
+    [
+     -14.665,
+     34.69
+    ],
+    [
+     -3.327,
+     33.298
+    ],
+    [
+     7.019,
+     33.062
+    ],
+    [
+     9.561,
+     31.773
+    ],
+    [
+     13.828,
+     31.147
+    ],
+    [
+     15.982,
+     29.555
+    ],
+    [
+     17.278,
+     25.558
+    ],
+    [
+     21.38,
+     27.613
+    ],
+    [
+     23.177,
+     29.116
+    ]
+   ],
+   "from": 0.0,
+   "dur": 0.01,
+   "h": 0.0005,
+   "size": 12,
+   "drape": 0.015,
+   "color": "#ffffff"
+  },
+  {
+   "type": "dateline",
+   "scene": "china",
+   "path": [
+    [
+     23.177,
+     29.116
+    ],
+    [
+     26.624,
+     30.312
+    ],
+    [
+     28.474,
+     31.535
+    ],
+    [
+     28.995,
+     29.983
+    ],
+    [
+     28.629,
+     28.981
+    ],
+    [
+     27.633,
+     28.493
+    ],
+    [
+     26.592,
+     27.327
+    ],
+    [
+     27.133,
+     26.523
+    ],
+    [
+     25.82,
+     25.65
+    ],
+    [
+     24.189,
+     24.624
+    ],
+    [
+     23.152,
+     23.432
+    ],
+    [
+     23.466,
+     22.522
+    ],
+    [
+     22.806,
+     22.427
+    ],
+    [
+     22.514,
+     23.171
+    ],
+    [
+     22.211,
+     23.187
+    ],
+    [
+     21.939,
+     22.3
+    ],
+    [
+     22.321,
+     21.714
+    ],
+    [
+     22.354,
+     21.104
+    ],
+    [
+     22.839,
+     20.536
+    ],
+    [
+     22.853,
+     19.753
+    ],
+    [
+     22.009,
+     19.16
+    ],
+    [
+     21.274,
+     17.871
+    ],
+    [
+     19.176,
+     16.173
+    ],
+    [
+     18.589,
+     15.351
+    ],
+    [
+     19.401,
+     11.788
+    ],
+    [
+     19.676,
+     9.291
+    ],
+    [
+     18.029,
+     10.687
+    ],
+    [
+     17.291,
+     11.616
+    ],
+    [
+     14.745,
+     13.849
+    ],
+    [
+     13.28,
+     14.073
+    ],
+    [
+     11.202,
+     13.828
+    ],
+    [
+     11.174,
+     13.336
+    ],
+    [
+     10.691,
+     13.167
+    ],
+    [
+     8.979,
+     13.434
+    ],
+    [
+     6.616,
+     13.37
+    ],
+    [
+     5.012,
+     12.239
+    ],
+    [
+     4.063,
+     10.965
+    ],
+    [
+     2.394,
+     10.747
+    ],
+    [
+     0.566,
+     13.734
+    ],
+    [
+     -2.235,
+     14.278
+    ],
+    [
+     -7.764,
+     15.956
+    ],
+    [
+     -13.816,
+     19.083
+    ],
+    [
+     -16.19,
+     21.597
+    ],
+    [
+     -16.567,
+     23.826
+    ],
+    [
+     -17.133,
+     24.216
+    ],
+    [
+     -17.395,
+     27.994
+    ],
+    [
+     -15.941,
+     32.071
+    ],
+    [
+     -16.302,
+     33.591
+    ],
+    [
+     -15.362,
+     33.125
+    ],
+    [
+     -15.123,
+     32.955
+    ],
+    [
+     -14.598,
+     33.785
+    ],
+    [
+     -14.665,
+     34.69
+    ],
+    [
+     -3.327,
+     33.298
+    ],
+    [
+     7.019,
+     33.062
+    ],
+    [
+     9.561,
+     31.773
+    ],
+    [
+     13.828,
+     31.147
+    ],
+    [
+     15.982,
+     29.555
+    ],
+    [
+     17.278,
+     25.558
+    ],
+    [
+     21.38,
+     27.613
+    ],
+    [
+     23.177,
+     29.116
+    ]
+   ],
+   "from": 0.0,
+   "dur": 0.01,
+   "h": 0.0005,
+   "size": 12,
+   "drape": 0.015,
+   "color": "#ffffff"
+  },
+  {
+   "type": "dateline",
+   "scene": "china",
+   "path": [
+    [
+     29.13,
+     -14.952
+    ],
+    [
+     27.228,
+     -13.509
+    ],
+    [
+     24.718,
+     -13.701
+    ],
+    [
+     23.14,
+     -14.577
+    ],
+    [
+     21.565,
+     -14.708
+    ],
+    [
+     20.4,
+     -12.278
+    ],
+    [
+     20.257,
+     -10.549
+    ],
+    [
+     19.85,
+     -7.716
+    ],
+    [
+     18.638,
+     -6.825
+    ],
+    [
+     15.343,
+     -7.63
+    ],
+    [
+     13.148,
+     -7.059
+    ],
+    [
+     10.384,
+     -6.945
+    ],
+    [
+     8.171,
+     -5.477
+    ],
+    [
+     5.174,
+     -2.81
+    ],
+    [
+     4.218,
+     -0.714
+    ],
+    [
+     5.138,
+     0.84
+    ],
+    [
+     3.248,
+     3.183
+    ],
+    [
+     2.97,
+     4.856
+    ],
+    [
+     2.817,
+     7.09
+    ],
+    [
+     5.165,
+     7.539
+    ],
+    [
+     8.592,
+     8.827
+    ],
+    [
+     8.927,
+     10.936
+    ],
+    [
+     11.504,
+     12.513
+    ],
+    [
+     14.206,
+     13.475
+    ],
+    [
+     15.417,
+     12.712
+    ],
+    [
+     16.631,
+     10.638
+    ],
+    [
+     18.897,
+     8.462
+    ],
+    [
+     23.999,
+     6.045
+    ],
+    [
+     29.731,
+     6.024
+    ],
+    [
+     31.237,
+     8.545
+    ],
+    [
+     34.392,
+     9.714
+    ],
+    [
+     36.705,
+     10.824
+    ],
+    [
+     34.732,
+     11.776
+    ],
+    [
+     35.826,
+     14.142
+    ],
+    [
+     37.129,
+     17.825
+    ],
+    [
+     39.737,
+     17.528
+    ],
+    [
+     41.139,
+     15.399
+    ],
+    [
+     43.798,
+     14.118
+    ],
+    [
+     46.468,
+     14.392
+    ],
+    [
+     46.374,
+     11.993
+    ],
+    [
+     45.341,
+     9.63
+    ],
+    [
+     44.674,
+     8.704
+    ],
+    [
+     43.777,
+     6.974
+    ],
+    [
+     42.012,
+     5.858
+    ],
+    [
+     39.302,
+     3.482
+    ],
+    [
+     39.088,
+     5.394
+    ],
+    [
+     37.466,
+     2.013
+    ],
+    [
+     40.322,
+     1.675
+    ],
+    [
+     38.543,
+     0.232
+    ],
+    [
+     40.679,
+     -3.64
+    ],
+    [
+     39.543,
+     -5.279
+    ],
+    [
+     41.004,
+     -6.969
+    ],
+    [
+     39.478,
+     -8.86
+    ],
+    [
+     39.151,
+     -10.649
+    ],
+    [
+     37.56,
+     -12.244
+    ],
+    [
+     35.145,
+     -13.528
+    ],
+    [
+     34.17,
+     -14.116
+    ],
+    [
+     31.829,
+     -14.972
+    ],
+    [
+     31.011,
+     -15.021
+    ],
+    [
+     29.13,
+     -14.952
+    ]
+   ],
+   "from": 0.2,
+   "dur": 1.2,
+   "h": 0.0005,
+   "size": 12,
+   "drape": 0.015,
+   "color": "#ffe600"
+  },
+  {
+   "type": "dateline",
+   "scene": "india",
+   "path": [
+    [
+     23.177,
+     29.116
+    ],
+    [
+     26.624,
+     30.312
+    ],
+    [
+     28.474,
+     31.535
+    ],
+    [
+     28.995,
+     29.983
+    ],
+    [
+     28.629,
+     28.981
+    ],
+    [
+     27.633,
+     28.493
+    ],
+    [
+     26.592,
+     27.327
+    ],
+    [
+     27.133,
+     26.523
+    ],
+    [
+     25.82,
+     25.65
+    ],
+    [
+     24.189,
+     24.624
+    ],
+    [
+     23.152,
+     23.432
+    ],
+    [
+     23.466,
+     22.522
+    ],
+    [
+     22.806,
+     22.427
+    ],
+    [
+     22.514,
+     23.171
+    ],
+    [
+     22.211,
+     23.187
+    ],
+    [
+     21.939,
+     22.3
+    ],
+    [
+     22.321,
+     21.714
+    ],
+    [
+     22.354,
+     21.104
+    ],
+    [
+     22.839,
+     20.536
+    ],
+    [
+     22.853,
+     19.753
+    ],
+    [
+     22.009,
+     19.16
+    ],
+    [
+     21.274,
+     17.871
+    ],
+    [
+     19.176,
+     16.173
+    ],
+    [
+     18.589,
+     15.351
+    ],
+    [
+     19.401,
+     11.788
+    ],
+    [
+     19.676,
+     9.291
+    ],
+    [
+     18.029,
+     10.687
+    ],
+    [
+     17.291,
+     11.616
+    ],
+    [
+     14.745,
+     13.849
+    ],
+    [
+     13.28,
+     14.073
+    ],
+    [
+     11.202,
+     13.828
+    ],
+    [
+     11.174,
+     13.336
+    ],
+    [
+     10.691,
+     13.167
+    ],
+    [
+     8.979,
+     13.434
+    ],
+    [
+     6.616,
+     13.37
+    ],
+    [
+     5.012,
+     12.239
+    ],
+    [
+     4.063,
+     10.965
+    ],
+    [
+     2.394,
+     10.747
+    ],
+    [
+     0.566,
+     13.734
+    ],
+    [
+     -2.235,
+     14.278
+    ],
+    [
+     -7.764,
+     15.956
+    ],
+    [
+     -13.816,
+     19.083
+    ],
+    [
+     -16.19,
+     21.597
+    ],
+    [
+     -16.567,
+     23.826
+    ],
+    [
+     -17.133,
+     24.216
+    ],
+    [
+     -17.395,
+     27.994
+    ],
+    [
+     -15.941,
+     32.071
+    ],
+    [
+     -16.302,
+     33.591
+    ],
+    [
+     -15.362,
+     33.125
+    ],
+    [
+     -15.123,
+     32.955
+    ],
+    [
+     -14.598,
+     33.785
+    ],
+    [
+     -14.665,
+     34.69
+    ],
+    [
+     -3.327,
+     33.298
+    ],
+    [
+     7.019,
+     33.062
+    ],
+    [
+     9.561,
+     31.773
+    ],
+    [
+     13.828,
+     31.147
+    ],
+    [
+     15.982,
+     29.555
+    ],
+    [
+     17.278,
+     25.558
+    ],
+    [
+     21.38,
+     27.613
+    ],
+    [
+     23.177,
+     29.116
+    ]
+   ],
+   "from": 0,
+   "dur": 0.01,
+   "h": 0.0005,
+   "size": 12,
+   "drape": 0.015,
+   "color": "#ffffff"
+  },
+  {
+   "type": "dateline",
+   "scene": "india",
+   "path": [
+    [
+     29.13,
+     -14.952
+    ],
+    [
+     27.228,
+     -13.509
+    ],
+    [
+     24.718,
+     -13.701
+    ],
+    [
+     23.14,
+     -14.577
+    ],
+    [
+     21.565,
+     -14.708
+    ],
+    [
+     20.4,
+     -12.278
+    ],
+    [
+     20.257,
+     -10.549
+    ],
+    [
+     19.85,
+     -7.716
+    ],
+    [
+     18.638,
+     -6.825
+    ],
+    [
+     15.343,
+     -7.63
+    ],
+    [
+     13.148,
+     -7.059
+    ],
+    [
+     10.384,
+     -6.945
+    ],
+    [
+     8.171,
+     -5.477
+    ],
+    [
+     5.174,
+     -2.81
+    ],
+    [
+     4.218,
+     -0.714
+    ],
+    [
+     5.138,
+     0.84
+    ],
+    [
+     3.248,
+     3.183
+    ],
+    [
+     2.97,
+     4.856
+    ],
+    [
+     2.817,
+     7.09
+    ],
+    [
+     5.165,
+     7.539
+    ],
+    [
+     8.592,
+     8.827
+    ],
+    [
+     8.927,
+     10.936
+    ],
+    [
+     11.504,
+     12.513
+    ],
+    [
+     14.206,
+     13.475
+    ],
+    [
+     15.417,
+     12.712
+    ],
+    [
+     16.631,
+     10.638
+    ],
+    [
+     18.897,
+     8.462
+    ],
+    [
+     23.999,
+     6.045
+    ],
+    [
+     29.731,
+     6.024
+    ],
+    [
+     31.237,
+     8.545
+    ],
+    [
+     34.392,
+     9.714
+    ],
+    [
+     36.705,
+     10.824
+    ],
+    [
+     34.732,
+     11.776
+    ],
+    [
+     35.826,
+     14.142
+    ],
+    [
+     37.129,
+     17.825
+    ],
+    [
+     39.737,
+     17.528
+    ],
+    [
+     41.139,
+     15.399
+    ],
+    [
+     43.798,
+     14.118
+    ],
+    [
+     46.468,
+     14.392
+    ],
+    [
+     46.374,
+     11.993
+    ],
+    [
+     45.341,
+     9.63
+    ],
+    [
+     44.674,
+     8.704
+    ],
+    [
+     43.777,
+     6.974
+    ],
+    [
+     42.012,
+     5.858
+    ],
+    [
+     39.302,
+     3.482
+    ],
+    [
+     39.088,
+     5.394
+    ],
+    [
+     37.466,
+     2.013
+    ],
+    [
+     40.322,
+     1.675
+    ],
+    [
+     38.543,
+     0.232
+    ],
+    [
+     40.679,
+     -3.64
+    ],
+    [
+     39.543,
+     -5.279
+    ],
+    [
+     41.004,
+     -6.969
+    ],
+    [
+     39.478,
+     -8.86
+    ],
+    [
+     39.151,
+     -10.649
+    ],
+    [
+     37.56,
+     -12.244
+    ],
+    [
+     35.145,
+     -13.528
+    ],
+    [
+     34.17,
+     -14.116
+    ],
+    [
+     31.829,
+     -14.972
+    ],
+    [
+     31.011,
+     -15.021
+    ],
+    [
+     29.13,
+     -14.952
+    ]
+   ],
+   "from": 0,
+   "dur": 0.01,
+   "h": 0.0005,
+   "size": 12,
+   "drape": 0.015,
+   "color": "#ffe600"
+  },
+  {
+   "type": "dateline",
+   "scene": "india",
+   "path": [
+    [
+     11.867,
+     -20.059
+    ],
+    [
+     13.494,
+     -20.024
+    ],
+    [
+     14.678,
+     -19.793
+    ],
+    [
+     14.228,
+     -17.802
+    ],
+    [
+     14.791,
+     -16.317
+    ],
+    [
+     17.368,
+     -15.312
+    ],
+    [
+     18.812,
+     -13.637
+    ],
+    [
+     19.078,
+     -12.07
+    ],
+    [
+     18.624,
+     -11.067
+    ],
+    [
+     18.897,
+     -10.091
+    ],
+    [
+     21.175,
+     -10.074
+    ],
+    [
+     22.315,
+     -10.432
+    ],
+    [
+     22.943,
+     -11.892
+    ],
+    [
+     22.559,
+     -12.504
+    ],
+    [
+     22.541,
+     -13.8
+    ],
+    [
+     23.786,
+     -14.393
+    ],
+    [
+     23.795,
+     -15.835
+    ],
+    [
+     24.729,
+     -16.999
+    ],
+    [
+     26.803,
+     -17.726
+    ],
+    [
+     28.705,
+     -18.298
+    ],
+    [
+     30.78,
+     -18.607
+    ],
+    [
+     31.348,
+     -16.96
+    ],
+    [
+     32.233,
+     -18.081
+    ],
+    [
+     34.213,
+     -17.874
+    ],
+    [
+     34.259,
+     -17.173
+    ],
+    [
+     35.161,
+     -16.528
+    ],
+    [
+     36.914,
+     -15.195
+    ],
+    [
+     38.184,
+     -15.051
+    ],
+    [
+     38.853,
+     -15.699
+    ],
+    [
+     39.33,
+     -16.901
+    ],
+    [
+     37.761,
+     -18.239
+    ],
+    [
+     37.252,
+     -20.057
+    ],
+    [
+     36.448,
+     -21.488
+    ],
+    [
+     35.997,
+     -22.521
+    ],
+    [
+     35.093,
+     -21.161
+    ],
+    [
+     34.334,
+     -20.985
+    ],
+    [
+     35.205,
+     -19.872
+    ],
+    [
+     33.021,
+     -19.61
+    ],
+    [
+     31.978,
+     -18.542
+    ],
+    [
+     31.436,
+     -18.623
+    ],
+    [
+     31.893,
+     -19.787
+    ],
+    [
+     31.89,
+     -20.78
+    ],
+    [
+     32.392,
+     -22.748
+    ],
+    [
+     31.83,
+     -23.364
+    ],
+    [
+     30.478,
+     -23.563
+    ],
+    [
+     28.927,
+     -25.439
+    ],
+    [
+     26.749,
+     -27.396
+    ],
+    [
+     24.043,
+     -29.405
+    ],
+    [
+     23.116,
+     -31.427
+    ],
+    [
+     22.217,
+     -34.783
+    ],
+    [
+     19.683,
+     -36.857
+    ],
+    [
+     18.233,
+     -34.851
+    ],
+    [
+     16.753,
+     -30.671
+    ],
+    [
+     15.821,
+     -28.137
+    ],
+    [
+     15.655,
+     -25.138
+    ],
+    [
+     16.248,
+     -22.903
+    ],
+    [
+     15.432,
+     -22.513
+    ],
+    [
+     12.355,
+     -21.835
+    ],
+    [
+     13.794,
+     -21.314
+    ],
+    [
+     11.867,
+     -20.059
+    ]
+   ],
+   "from": 0.2,
+   "dur": 1.0,
+   "h": 0.0005,
+   "size": 12,
+   "drape": 0.015,
+   "color": "#3dff7a"
+  },
+  {
+   "type": "dateline",
+   "scene": "room",
+   "path": [
+    [
+     23.177,
+     29.116
+    ],
+    [
+     26.624,
+     30.312
+    ],
+    [
+     28.474,
+     31.535
+    ],
+    [
+     28.995,
+     29.983
+    ],
+    [
+     28.629,
+     28.981
+    ],
+    [
+     27.633,
+     28.493
+    ],
+    [
+     26.592,
+     27.327
+    ],
+    [
+     27.133,
+     26.523
+    ],
+    [
+     25.82,
+     25.65
+    ],
+    [
+     24.189,
+     24.624
+    ],
+    [
+     23.152,
+     23.432
+    ],
+    [
+     23.466,
+     22.522
+    ],
+    [
+     22.806,
+     22.427
+    ],
+    [
+     22.514,
+     23.171
+    ],
+    [
+     22.211,
+     23.187
+    ],
+    [
+     21.939,
+     22.3
+    ],
+    [
+     22.321,
+     21.714
+    ],
+    [
+     22.354,
+     21.104
+    ],
+    [
+     22.839,
+     20.536
+    ],
+    [
+     22.853,
+     19.753
+    ],
+    [
+     22.009,
+     19.16
+    ],
+    [
+     21.274,
+     17.871
+    ],
+    [
+     19.176,
+     16.173
+    ],
+    [
+     18.589,
+     15.351
+    ],
+    [
+     19.401,
+     11.788
+    ],
+    [
+     19.676,
+     9.291
+    ],
+    [
+     18.029,
+     10.687
+    ],
+    [
+     17.291,
+     11.616
+    ],
+    [
+     14.745,
+     13.849
+    ],
+    [
+     13.28,
+     14.073
+    ],
+    [
+     11.202,
+     13.828
+    ],
+    [
+     11.174,
+     13.336
+    ],
+    [
+     10.691,
+     13.167
+    ],
+    [
+     8.979,
+     13.434
+    ],
+    [
+     6.616,
+     13.37
+    ],
+    [
+     5.012,
+     12.239
+    ],
+    [
+     4.063,
+     10.965
+    ],
+    [
+     2.394,
+     10.747
+    ],
+    [
+     0.566,
+     13.734
+    ],
+    [
+     -2.235,
+     14.278
+    ],
+    [
+     -7.764,
+     15.956
+    ],
+    [
+     -13.816,
+     19.083
+    ],
+    [
+     -16.19,
+     21.597
+    ],
+    [
+     -16.567,
+     23.826
+    ],
+    [
+     -17.133,
+     24.216
+    ],
+    [
+     -17.395,
+     27.994
+    ],
+    [
+     -15.941,
+     32.071
+    ],
+    [
+     -16.302,
+     33.591
+    ],
+    [
+     -15.362,
+     33.125
+    ],
+    [
+     -15.123,
+     32.955
+    ],
+    [
+     -14.598,
+     33.785
+    ],
+    [
+     -14.665,
+     34.69
+    ],
+    [
+     -3.327,
+     33.298
+    ],
+    [
+     7.019,
+     33.062
+    ],
+    [
+     9.561,
+     31.773
+    ],
+    [
+     13.828,
+     31.147
+    ],
+    [
+     15.982,
+     29.555
+    ],
+    [
+     17.278,
+     25.558
+    ],
+    [
+     21.38,
+     27.613
+    ],
+    [
+     23.177,
+     29.116
+    ]
+   ],
+   "from": 0,
+   "dur": 0.01,
+   "h": 0.0005,
+   "size": 12,
+   "drape": 0.015,
+   "color": "#ffffff"
+  },
+  {
+   "type": "dateline",
+   "scene": "room",
+   "path": [
+    [
+     29.13,
+     -14.952
+    ],
+    [
+     27.228,
+     -13.509
+    ],
+    [
+     24.718,
+     -13.701
+    ],
+    [
+     23.14,
+     -14.577
+    ],
+    [
+     21.565,
+     -14.708
+    ],
+    [
+     20.4,
+     -12.278
+    ],
+    [
+     20.257,
+     -10.549
+    ],
+    [
+     19.85,
+     -7.716
+    ],
+    [
+     18.638,
+     -6.825
+    ],
+    [
+     15.343,
+     -7.63
+    ],
+    [
+     13.148,
+     -7.059
+    ],
+    [
+     10.384,
+     -6.945
+    ],
+    [
+     8.171,
+     -5.477
+    ],
+    [
+     5.174,
+     -2.81
+    ],
+    [
+     4.218,
+     -0.714
+    ],
+    [
+     5.138,
+     0.84
+    ],
+    [
+     3.248,
+     3.183
+    ],
+    [
+     2.97,
+     4.856
+    ],
+    [
+     2.817,
+     7.09
+    ],
+    [
+     5.165,
+     7.539
+    ],
+    [
+     8.592,
+     8.827
+    ],
+    [
+     8.927,
+     10.936
+    ],
+    [
+     11.504,
+     12.513
+    ],
+    [
+     14.206,
+     13.475
+    ],
+    [
+     15.417,
+     12.712
+    ],
+    [
+     16.631,
+     10.638
+    ],
+    [
+     18.897,
+     8.462
+    ],
+    [
+     23.999,
+     6.045
+    ],
+    [
+     29.731,
+     6.024
+    ],
+    [
+     31.237,
+     8.545
+    ],
+    [
+     34.392,
+     9.714
+    ],
+    [
+     36.705,
+     10.824
+    ],
+    [
+     34.732,
+     11.776
+    ],
+    [
+     35.826,
+     14.142
+    ],
+    [
+     37.129,
+     17.825
+    ],
+    [
+     39.737,
+     17.528
+    ],
+    [
+     41.139,
+     15.399
+    ],
+    [
+     43.798,
+     14.118
+    ],
+    [
+     46.468,
+     14.392
+    ],
+    [
+     46.374,
+     11.993
+    ],
+    [
+     45.341,
+     9.63
+    ],
+    [
+     44.674,
+     8.704
+    ],
+    [
+     43.777,
+     6.974
+    ],
+    [
+     42.012,
+     5.858
+    ],
+    [
+     39.302,
+     3.482
+    ],
+    [
+     39.088,
+     5.394
+    ],
+    [
+     37.466,
+     2.013
+    ],
+    [
+     40.322,
+     1.675
+    ],
+    [
+     38.543,
+     0.232
+    ],
+    [
+     40.679,
+     -3.64
+    ],
+    [
+     39.543,
+     -5.279
+    ],
+    [
+     41.004,
+     -6.969
+    ],
+    [
+     39.478,
+     -8.86
+    ],
+    [
+     39.151,
+     -10.649
+    ],
+    [
+     37.56,
+     -12.244
+    ],
+    [
+     35.145,
+     -13.528
+    ],
+    [
+     34.17,
+     -14.116
+    ],
+    [
+     31.829,
+     -14.972
+    ],
+    [
+     31.011,
+     -15.021
+    ],
+    [
+     29.13,
+     -14.952
+    ]
+   ],
+   "from": 0,
+   "dur": 0.01,
+   "h": 0.0005,
+   "size": 12,
+   "drape": 0.015,
+   "color": "#ffe600"
+  },
+  {
+   "type": "dateline",
+   "scene": "room",
+   "path": [
+    [
+     11.867,
+     -20.059
+    ],
+    [
+     13.494,
+     -20.024
+    ],
+    [
+     14.678,
+     -19.793
+    ],
+    [
+     14.228,
+     -17.802
+    ],
+    [
+     14.791,
+     -16.317
+    ],
+    [
+     17.368,
+     -15.312
+    ],
+    [
+     18.812,
+     -13.637
+    ],
+    [
+     19.078,
+     -12.07
+    ],
+    [
+     18.624,
+     -11.067
+    ],
+    [
+     18.897,
+     -10.091
+    ],
+    [
+     21.175,
+     -10.074
+    ],
+    [
+     22.315,
+     -10.432
+    ],
+    [
+     22.943,
+     -11.892
+    ],
+    [
+     22.559,
+     -12.504
+    ],
+    [
+     22.541,
+     -13.8
+    ],
+    [
+     23.786,
+     -14.393
+    ],
+    [
+     23.795,
+     -15.835
+    ],
+    [
+     24.729,
+     -16.999
+    ],
+    [
+     26.803,
+     -17.726
+    ],
+    [
+     28.705,
+     -18.298
+    ],
+    [
+     30.78,
+     -18.607
+    ],
+    [
+     31.348,
+     -16.96
+    ],
+    [
+     32.233,
+     -18.081
+    ],
+    [
+     34.213,
+     -17.874
+    ],
+    [
+     34.259,
+     -17.173
+    ],
+    [
+     35.161,
+     -16.528
+    ],
+    [
+     36.914,
+     -15.195
+    ],
+    [
+     38.184,
+     -15.051
+    ],
+    [
+     38.853,
+     -15.699
+    ],
+    [
+     39.33,
+     -16.901
+    ],
+    [
+     37.761,
+     -18.239
+    ],
+    [
+     37.252,
+     -20.057
+    ],
+    [
+     36.448,
+     -21.488
+    ],
+    [
+     35.997,
+     -22.521
+    ],
+    [
+     35.093,
+     -21.161
+    ],
+    [
+     34.334,
+     -20.985
+    ],
+    [
+     35.205,
+     -19.872
+    ],
+    [
+     33.021,
+     -19.61
+    ],
+    [
+     31.978,
+     -18.542
+    ],
+    [
+     31.436,
+     -18.623
+    ],
+    [
+     31.893,
+     -19.787
+    ],
+    [
+     31.89,
+     -20.78
+    ],
+    [
+     32.392,
+     -22.748
+    ],
+    [
+     31.83,
+     -23.364
+    ],
+    [
+     30.478,
+     -23.563
+    ],
+    [
+     28.927,
+     -25.439
+    ],
+    [
+     26.749,
+     -27.396
+    ],
+    [
+     24.043,
+     -29.405
+    ],
+    [
+     23.116,
+     -31.427
+    ],
+    [
+     22.217,
+     -34.783
+    ],
+    [
+     19.683,
+     -36.857
+    ],
+    [
+     18.233,
+     -34.851
+    ],
+    [
+     16.753,
+     -30.671
+    ],
+    [
+     15.821,
+     -28.137
+    ],
+    [
+     15.655,
+     -25.138
+    ],
+    [
+     16.248,
+     -22.903
+    ],
+    [
+     15.432,
+     -22.513
+    ],
+    [
+     12.355,
+     -21.835
+    ],
+    [
+     13.794,
+     -21.314
+    ],
+    [
+     11.867,
+     -20.059
+    ]
+   ],
+   "from": 0,
+   "dur": 0.01,
+   "h": 0.0005,
+   "size": 12,
+   "drape": 0.015,
+   "color": "#3dff7a"
+  },
+  {
+   "type": "dateline",
+   "scene": "why",
+   "path": [
+    [
+     23.177,
+     29.116
+    ],
+    [
+     26.624,
+     30.312
+    ],
+    [
+     28.474,
+     31.535
+    ],
+    [
+     28.995,
+     29.983
+    ],
+    [
+     28.629,
+     28.981
+    ],
+    [
+     27.633,
+     28.493
+    ],
+    [
+     26.592,
+     27.327
+    ],
+    [
+     27.133,
+     26.523
+    ],
+    [
+     25.82,
+     25.65
+    ],
+    [
+     24.189,
+     24.624
+    ],
+    [
+     23.152,
+     23.432
+    ],
+    [
+     23.466,
+     22.522
+    ],
+    [
+     22.806,
+     22.427
+    ],
+    [
+     22.514,
+     23.171
+    ],
+    [
+     22.211,
+     23.187
+    ],
+    [
+     21.939,
+     22.3
+    ],
+    [
+     22.321,
+     21.714
+    ],
+    [
+     22.354,
+     21.104
+    ],
+    [
+     22.839,
+     20.536
+    ],
+    [
+     22.853,
+     19.753
+    ],
+    [
+     22.009,
+     19.16
+    ],
+    [
+     21.274,
+     17.871
+    ],
+    [
+     19.176,
+     16.173
+    ],
+    [
+     18.589,
+     15.351
+    ],
+    [
+     19.401,
+     11.788
+    ],
+    [
+     19.676,
+     9.291
+    ],
+    [
+     18.029,
+     10.687
+    ],
+    [
+     17.291,
+     11.616
+    ],
+    [
+     14.745,
+     13.849
+    ],
+    [
+     13.28,
+     14.073
+    ],
+    [
+     11.202,
+     13.828
+    ],
+    [
+     11.174,
+     13.336
+    ],
+    [
+     10.691,
+     13.167
+    ],
+    [
+     8.979,
+     13.434
+    ],
+    [
+     6.616,
+     13.37
+    ],
+    [
+     5.012,
+     12.239
+    ],
+    [
+     4.063,
+     10.965
+    ],
+    [
+     2.394,
+     10.747
+    ],
+    [
+     0.566,
+     13.734
+    ],
+    [
+     -2.235,
+     14.278
+    ],
+    [
+     -7.764,
+     15.956
+    ],
+    [
+     -13.816,
+     19.083
+    ],
+    [
+     -16.19,
+     21.597
+    ],
+    [
+     -16.567,
+     23.826
+    ],
+    [
+     -17.133,
+     24.216
+    ],
+    [
+     -17.395,
+     27.994
+    ],
+    [
+     -15.941,
+     32.071
+    ],
+    [
+     -16.302,
+     33.591
+    ],
+    [
+     -15.362,
+     33.125
+    ],
+    [
+     -15.123,
+     32.955
+    ],
+    [
+     -14.598,
+     33.785
+    ],
+    [
+     -14.665,
+     34.69
+    ],
+    [
+     -3.327,
+     33.298
+    ],
+    [
+     7.019,
+     33.062
+    ],
+    [
+     9.561,
+     31.773
+    ],
+    [
+     13.828,
+     31.147
+    ],
+    [
+     15.982,
+     29.555
+    ],
+    [
+     17.278,
+     25.558
+    ],
+    [
+     21.38,
+     27.613
+    ],
+    [
+     23.177,
+     29.116
+    ]
+   ],
+   "from": 0,
+   "dur": 0.01,
+   "h": 0.0005,
+   "size": 12,
+   "drape": 0.015,
+   "color": "#ffffff"
+  },
+  {
+   "type": "dateline",
+   "scene": "why",
+   "path": [
+    [
+     29.13,
+     -14.952
+    ],
+    [
+     27.228,
+     -13.509
+    ],
+    [
+     24.718,
+     -13.701
+    ],
+    [
+     23.14,
+     -14.577
+    ],
+    [
+     21.565,
+     -14.708
+    ],
+    [
+     20.4,
+     -12.278
+    ],
+    [
+     20.257,
+     -10.549
+    ],
+    [
+     19.85,
+     -7.716
+    ],
+    [
+     18.638,
+     -6.825
+    ],
+    [
+     15.343,
+     -7.63
+    ],
+    [
+     13.148,
+     -7.059
+    ],
+    [
+     10.384,
+     -6.945
+    ],
+    [
+     8.171,
+     -5.477
+    ],
+    [
+     5.174,
+     -2.81
+    ],
+    [
+     4.218,
+     -0.714
+    ],
+    [
+     5.138,
+     0.84
+    ],
+    [
+     3.248,
+     3.183
+    ],
+    [
+     2.97,
+     4.856
+    ],
+    [
+     2.817,
+     7.09
+    ],
+    [
+     5.165,
+     7.539
+    ],
+    [
+     8.592,
+     8.827
+    ],
+    [
+     8.927,
+     10.936
+    ],
+    [
+     11.504,
+     12.513
+    ],
+    [
+     14.206,
+     13.475
+    ],
+    [
+     15.417,
+     12.712
+    ],
+    [
+     16.631,
+     10.638
+    ],
+    [
+     18.897,
+     8.462
+    ],
+    [
+     23.999,
+     6.045
+    ],
+    [
+     29.731,
+     6.024
+    ],
+    [
+     31.237,
+     8.545
+    ],
+    [
+     34.392,
+     9.714
+    ],
+    [
+     36.705,
+     10.824
+    ],
+    [
+     34.732,
+     11.776
+    ],
+    [
+     35.826,
+     14.142
+    ],
+    [
+     37.129,
+     17.825
+    ],
+    [
+     39.737,
+     17.528
+    ],
+    [
+     41.139,
+     15.399
+    ],
+    [
+     43.798,
+     14.118
+    ],
+    [
+     46.468,
+     14.392
+    ],
+    [
+     46.374,
+     11.993
+    ],
+    [
+     45.341,
+     9.63
+    ],
+    [
+     44.674,
+     8.704
+    ],
+    [
+     43.777,
+     6.974
+    ],
+    [
+     42.012,
+     5.858
+    ],
+    [
+     39.302,
+     3.482
+    ],
+    [
+     39.088,
+     5.394
+    ],
+    [
+     37.466,
+     2.013
+    ],
+    [
+     40.322,
+     1.675
+    ],
+    [
+     38.543,
+     0.232
+    ],
+    [
+     40.679,
+     -3.64
+    ],
+    [
+     39.543,
+     -5.279
+    ],
+    [
+     41.004,
+     -6.969
+    ],
+    [
+     39.478,
+     -8.86
+    ],
+    [
+     39.151,
+     -10.649
+    ],
+    [
+     37.56,
+     -12.244
+    ],
+    [
+     35.145,
+     -13.528
+    ],
+    [
+     34.17,
+     -14.116
+    ],
+    [
+     31.829,
+     -14.972
+    ],
+    [
+     31.011,
+     -15.021
+    ],
+    [
+     29.13,
+     -14.952
+    ]
+   ],
+   "from": 0,
+   "dur": 0.01,
+   "h": 0.0005,
+   "size": 12,
+   "drape": 0.015,
+   "color": "#ffe600"
+  },
+  {
+   "type": "dateline",
+   "scene": "why",
+   "path": [
+    [
+     11.867,
+     -20.059
+    ],
+    [
+     13.494,
+     -20.024
+    ],
+    [
+     14.678,
+     -19.793
+    ],
+    [
+     14.228,
+     -17.802
+    ],
+    [
+     14.791,
+     -16.317
+    ],
+    [
+     17.368,
+     -15.312
+    ],
+    [
+     18.812,
+     -13.637
+    ],
+    [
+     19.078,
+     -12.07
+    ],
+    [
+     18.624,
+     -11.067
+    ],
+    [
+     18.897,
+     -10.091
+    ],
+    [
+     21.175,
+     -10.074
+    ],
+    [
+     22.315,
+     -10.432
+    ],
+    [
+     22.943,
+     -11.892
+    ],
+    [
+     22.559,
+     -12.504
+    ],
+    [
+     22.541,
+     -13.8
+    ],
+    [
+     23.786,
+     -14.393
+    ],
+    [
+     23.795,
+     -15.835
+    ],
+    [
+     24.729,
+     -16.999
+    ],
+    [
+     26.803,
+     -17.726
+    ],
+    [
+     28.705,
+     -18.298
+    ],
+    [
+     30.78,
+     -18.607
+    ],
+    [
+     31.348,
+     -16.96
+    ],
+    [
+     32.233,
+     -18.081
+    ],
+    [
+     34.213,
+     -17.874
+    ],
+    [
+     34.259,
+     -17.173
+    ],
+    [
+     35.161,
+     -16.528
+    ],
+    [
+     36.914,
+     -15.195
+    ],
+    [
+     38.184,
+     -15.051
+    ],
+    [
+     38.853,
+     -15.699
+    ],
+    [
+     39.33,
+     -16.901
+    ],
+    [
+     37.761,
+     -18.239
+    ],
+    [
+     37.252,
+     -20.057
+    ],
+    [
+     36.448,
+     -21.488
+    ],
+    [
+     35.997,
+     -22.521
+    ],
+    [
+     35.093,
+     -21.161
+    ],
+    [
+     34.334,
+     -20.985
+    ],
+    [
+     35.205,
+     -19.872
+    ],
+    [
+     33.021,
+     -19.61
+    ],
+    [
+     31.978,
+     -18.542
+    ],
+    [
+     31.436,
+     -18.623
+    ],
+    [
+     31.893,
+     -19.787
+    ],
+    [
+     31.89,
+     -20.78
+    ],
+    [
+     32.392,
+     -22.748
+    ],
+    [
+     31.83,
+     -23.364
+    ],
+    [
+     30.478,
+     -23.563
+    ],
+    [
+     28.927,
+     -25.439
+    ],
+    [
+     26.749,
+     -27.396
+    ],
+    [
+     24.043,
+     -29.405
+    ],
+    [
+     23.116,
+     -31.427
+    ],
+    [
+     22.217,
+     -34.783
+    ],
+    [
+     19.683,
+     -36.857
+    ],
+    [
+     18.233,
+     -34.851
+    ],
+    [
+     16.753,
+     -30.671
+    ],
+    [
+     15.821,
+     -28.137
+    ],
+    [
+     15.655,
+     -25.138
+    ],
+    [
+     16.248,
+     -22.903
+    ],
+    [
+     15.432,
+     -22.513
+    ],
+    [
+     12.355,
+     -21.835
+    ],
+    [
+     13.794,
+     -21.314
+    ],
+    [
+     11.867,
+     -20.059
+    ]
+   ],
+   "from": 0,
+   "dur": 0.01,
+   "h": 0.0005,
+   "size": 12,
+   "drape": 0.015,
+   "color": "#3dff7a"
+  },
+  {
+   "type": "dateline",
+   "scene": "grl",
+   "path": [
+    [
+     21.423,
+     13.722
+    ],
+    [
+     22.609,
+     13.17
+    ],
+    [
+     23.011,
+     12.412
+    ],
+    [
+     23.717,
+     12.243
+    ],
+    [
+     24.315,
+     11.711
+    ],
+    [
+     24.067,
+     10.523
+    ],
+    [
+     24.296,
+     8.832
+    ],
+    [
+     25.228,
+     8.271
+    ],
+    [
+     24.913,
+     7.128
+    ],
+    [
+     25.221,
+     5.938
+    ],
+    [
+     26.107,
+     5.461
+    ],
+    [
+     26.057,
+     4.765
+    ],
+    [
+     24.625,
+     3.889
+    ],
+    [
+     25.454,
+     4.068
+    ],
+    [
+     24.884,
+     3.482
+    ],
+    [
+     26.246,
+     2.423
+    ],
+    [
+     26.095,
+     1.503
+    ],
+    [
+     24.741,
+     1.579
+    ],
+    [
+     25.107,
+     0.685
+    ],
+    [
+     26.344,
+     0.536
+    ],
+    [
+     24.873,
+     -1.123
+    ],
+    [
+     23.729,
+     -1.813
+    ],
+    [
+     22.663,
+     -3.52
+    ],
+    [
+     22.054,
+     -3.598
+    ],
+    [
+     20.55,
+     -4.881
+    ],
+    [
+     20.557,
+     -6.634
+    ],
+    [
+     20.071,
+     -7.64
+    ],
+    [
+     19.627,
+     -9.925
+    ],
+    [
+     18.589,
+     -9.573
+    ],
+    [
+     17.54,
+     -9.087
+    ],
+    [
+     16.713,
+     -8.093
+    ],
+    [
+     16.626,
+     -6.738
+    ],
+    [
+     16.02,
+     -5.587
+    ],
+    [
+     16.424,
+     -4.716
+    ],
+    [
+     16.159,
+     -4.024
+    ],
+    [
+     16.401,
+     -2.986
+    ],
+    [
+     15.767,
+     -2.692
+    ],
+    [
+     16.179,
+     -1.851
+    ],
+    [
+     16.589,
+     -1.456
+    ],
+    [
+     17.196,
+     -0.621
+    ],
+    [
+     16.433,
+     0.626
+    ],
+    [
+     17.1,
+     1.076
+    ],
+    [
+     16.784,
+     1.956
+    ],
+    [
+     16.574,
+     2.217
+    ],
+    [
+     15.99,
+     2.626
+    ],
+    [
+     16.238,
+     3.578
+    ],
+    [
+     15.968,
+     4.63
+    ],
+    [
+     15.924,
+     6.338
+    ],
+    [
+     14.514,
+     7.319
+    ],
+    [
+     13.891,
+     8.191
+    ],
+    [
+     14.893,
+     8.495
+    ],
+    [
+     14.112,
+     9.209
+    ],
+    [
+     15.144,
+     10.1
+    ],
+    [
+     15.92,
+     10.894
+    ],
+    [
+     16.977,
+     11.676
+    ],
+    [
+     17.686,
+     12.179
+    ],
+    [
+     18.778,
+     11.992
+    ],
+    [
+     19.966,
+     12.753
+    ],
+    [
+     20.3,
+     13.317
+    ],
+    [
+     20.916,
+     13.629
+    ],
+    [
+     21.423,
+     13.722
+    ]
+   ],
+   "from": 0.3,
+   "dur": 1.2,
+   "h": 0.0005,
+   "size": 12,
+   "drape": 0.015,
+   "color": "#ffffff"
+  },
+  {
+   "type": "dateline",
+   "scene": "end",
+   "path": [
+    [
+     23.177,
+     29.116
+    ],
+    [
+     26.624,
+     30.312
+    ],
+    [
+     28.474,
+     31.535
+    ],
+    [
+     28.995,
+     29.983
+    ],
+    [
+     28.629,
+     28.981
+    ],
+    [
+     27.633,
+     28.493
+    ],
+    [
+     26.592,
+     27.327
+    ],
+    [
+     27.133,
+     26.523
+    ],
+    [
+     25.82,
+     25.65
+    ],
+    [
+     24.189,
+     24.624
+    ],
+    [
+     23.152,
+     23.432
+    ],
+    [
+     23.466,
+     22.522
+    ],
+    [
+     22.806,
+     22.427
+    ],
+    [
+     22.514,
+     23.171
+    ],
+    [
+     22.211,
+     23.187
+    ],
+    [
+     21.939,
+     22.3
+    ],
+    [
+     22.321,
+     21.714
+    ],
+    [
+     22.354,
+     21.104
+    ],
+    [
+     22.839,
+     20.536
+    ],
+    [
+     22.853,
+     19.753
+    ],
+    [
+     22.009,
+     19.16
+    ],
+    [
+     21.274,
+     17.871
+    ],
+    [
+     19.176,
+     16.173
+    ],
+    [
+     18.589,
+     15.351
+    ],
+    [
+     19.401,
+     11.788
+    ],
+    [
+     19.676,
+     9.291
+    ],
+    [
+     18.029,
+     10.687
+    ],
+    [
+     17.291,
+     11.616
+    ],
+    [
+     14.745,
+     13.849
+    ],
+    [
+     13.28,
+     14.073
+    ],
+    [
+     11.202,
+     13.828
+    ],
+    [
+     11.174,
+     13.336
+    ],
+    [
+     10.691,
+     13.167
+    ],
+    [
+     8.979,
+     13.434
+    ],
+    [
+     6.616,
+     13.37
+    ],
+    [
+     5.012,
+     12.239
+    ],
+    [
+     4.063,
+     10.965
+    ],
+    [
+     2.394,
+     10.747
+    ],
+    [
+     0.566,
+     13.734
+    ],
+    [
+     -2.235,
+     14.278
+    ],
+    [
+     -7.764,
+     15.956
+    ],
+    [
+     -13.816,
+     19.083
+    ],
+    [
+     -16.19,
+     21.597
+    ],
+    [
+     -16.567,
+     23.826
+    ],
+    [
+     -17.133,
+     24.216
+    ],
+    [
+     -17.395,
+     27.994
+    ],
+    [
+     -15.941,
+     32.071
+    ],
+    [
+     -16.302,
+     33.591
+    ],
+    [
+     -15.362,
+     33.125
+    ],
+    [
+     -15.123,
+     32.955
+    ],
+    [
+     -14.598,
+     33.785
+    ],
+    [
+     -14.665,
+     34.69
+    ],
+    [
+     -3.327,
+     33.298
+    ],
+    [
+     7.019,
+     33.062
+    ],
+    [
+     9.561,
+     31.773
+    ],
+    [
+     13.828,
+     31.147
+    ],
+    [
+     15.982,
+     29.555
+    ],
+    [
+     17.278,
+     25.558
+    ],
+    [
+     21.38,
+     27.613
+    ],
+    [
+     23.177,
+     29.116
+    ]
+   ],
+   "from": 0,
+   "dur": 0.01,
+   "h": 0.0005,
+   "size": 12,
+   "drape": 0.015,
+   "color": "#ffffff"
+  },
+  {
+   "type": "dateline",
+   "scene": "end",
+   "path": [
+    [
+     29.13,
+     -14.952
+    ],
+    [
+     27.228,
+     -13.509
+    ],
+    [
+     24.718,
+     -13.701
+    ],
+    [
+     23.14,
+     -14.577
+    ],
+    [
+     21.565,
+     -14.708
+    ],
+    [
+     20.4,
+     -12.278
+    ],
+    [
+     20.257,
+     -10.549
+    ],
+    [
+     19.85,
+     -7.716
+    ],
+    [
+     18.638,
+     -6.825
+    ],
+    [
+     15.343,
+     -7.63
+    ],
+    [
+     13.148,
+     -7.059
+    ],
+    [
+     10.384,
+     -6.945
+    ],
+    [
+     8.171,
+     -5.477
+    ],
+    [
+     5.174,
+     -2.81
+    ],
+    [
+     4.218,
+     -0.714
+    ],
+    [
+     5.138,
+     0.84
+    ],
+    [
+     3.248,
+     3.183
+    ],
+    [
+     2.97,
+     4.856
+    ],
+    [
+     2.817,
+     7.09
+    ],
+    [
+     5.165,
+     7.539
+    ],
+    [
+     8.592,
+     8.827
+    ],
+    [
+     8.927,
+     10.936
+    ],
+    [
+     11.504,
+     12.513
+    ],
+    [
+     14.206,
+     13.475
+    ],
+    [
+     15.417,
+     12.712
+    ],
+    [
+     16.631,
+     10.638
+    ],
+    [
+     18.897,
+     8.462
+    ],
+    [
+     23.999,
+     6.045
+    ],
+    [
+     29.731,
+     6.024
+    ],
+    [
+     31.237,
+     8.545
+    ],
+    [
+     34.392,
+     9.714
+    ],
+    [
+     36.705,
+     10.824
+    ],
+    [
+     34.732,
+     11.776
+    ],
+    [
+     35.826,
+     14.142
+    ],
+    [
+     37.129,
+     17.825
+    ],
+    [
+     39.737,
+     17.528
+    ],
+    [
+     41.139,
+     15.399
+    ],
+    [
+     43.798,
+     14.118
+    ],
+    [
+     46.468,
+     14.392
+    ],
+    [
+     46.374,
+     11.993
+    ],
+    [
+     45.341,
+     9.63
+    ],
+    [
+     44.674,
+     8.704
+    ],
+    [
+     43.777,
+     6.974
+    ],
+    [
+     42.012,
+     5.858
+    ],
+    [
+     39.302,
+     3.482
+    ],
+    [
+     39.088,
+     5.394
+    ],
+    [
+     37.466,
+     2.013
+    ],
+    [
+     40.322,
+     1.675
+    ],
+    [
+     38.543,
+     0.232
+    ],
+    [
+     40.679,
+     -3.64
+    ],
+    [
+     39.543,
+     -5.279
+    ],
+    [
+     41.004,
+     -6.969
+    ],
+    [
+     39.478,
+     -8.86
+    ],
+    [
+     39.151,
+     -10.649
+    ],
+    [
+     37.56,
+     -12.244
+    ],
+    [
+     35.145,
+     -13.528
+    ],
+    [
+     34.17,
+     -14.116
+    ],
+    [
+     31.829,
+     -14.972
+    ],
+    [
+     31.011,
+     -15.021
+    ],
+    [
+     29.13,
+     -14.952
+    ]
+   ],
+   "from": 0,
+   "dur": 0.01,
+   "h": 0.0005,
+   "size": 12,
+   "drape": 0.015,
+   "color": "#ffe600"
+  },
+  {
+   "type": "dateline",
+   "scene": "end",
+   "path": [
+    [
+     11.867,
+     -20.059
+    ],
+    [
+     13.494,
+     -20.024
+    ],
+    [
+     14.678,
+     -19.793
+    ],
+    [
+     14.228,
+     -17.802
+    ],
+    [
+     14.791,
+     -16.317
+    ],
+    [
+     17.368,
+     -15.312
+    ],
+    [
+     18.812,
+     -13.637
+    ],
+    [
+     19.078,
+     -12.07
+    ],
+    [
+     18.624,
+     -11.067
+    ],
+    [
+     18.897,
+     -10.091
+    ],
+    [
+     21.175,
+     -10.074
+    ],
+    [
+     22.315,
+     -10.432
+    ],
+    [
+     22.943,
+     -11.892
+    ],
+    [
+     22.559,
+     -12.504
+    ],
+    [
+     22.541,
+     -13.8
+    ],
+    [
+     23.786,
+     -14.393
+    ],
+    [
+     23.795,
+     -15.835
+    ],
+    [
+     24.729,
+     -16.999
+    ],
+    [
+     26.803,
+     -17.726
+    ],
+    [
+     28.705,
+     -18.298
+    ],
+    [
+     30.78,
+     -18.607
+    ],
+    [
+     31.348,
+     -16.96
+    ],
+    [
+     32.233,
+     -18.081
+    ],
+    [
+     34.213,
+     -17.874
+    ],
+    [
+     34.259,
+     -17.173
+    ],
+    [
+     35.161,
+     -16.528
+    ],
+    [
+     36.914,
+     -15.195
+    ],
+    [
+     38.184,
+     -15.051
+    ],
+    [
+     38.853,
+     -15.699
+    ],
+    [
+     39.33,
+     -16.901
+    ],
+    [
+     37.761,
+     -18.239
+    ],
+    [
+     37.252,
+     -20.057
+    ],
+    [
+     36.448,
+     -21.488
+    ],
+    [
+     35.997,
+     -22.521
+    ],
+    [
+     35.093,
+     -21.161
+    ],
+    [
+     34.334,
+     -20.985
+    ],
+    [
+     35.205,
+     -19.872
+    ],
+    [
+     33.021,
+     -19.61
+    ],
+    [
+     31.978,
+     -18.542
+    ],
+    [
+     31.436,
+     -18.623
+    ],
+    [
+     31.893,
+     -19.787
+    ],
+    [
+     31.89,
+     -20.78
+    ],
+    [
+     32.392,
+     -22.748
+    ],
+    [
+     31.83,
+     -23.364
+    ],
+    [
+     30.478,
+     -23.563
+    ],
+    [
+     28.927,
+     -25.439
+    ],
+    [
+     26.749,
+     -27.396
+    ],
+    [
+     24.043,
+     -29.405
+    ],
+    [
+     23.116,
+     -31.427
+    ],
+    [
+     22.217,
+     -34.783
+    ],
+    [
+     19.683,
+     -36.857
+    ],
+    [
+     18.233,
+     -34.851
+    ],
+    [
+     16.753,
+     -30.671
+    ],
+    [
+     15.821,
+     -28.137
+    ],
+    [
+     15.655,
+     -25.138
+    ],
+    [
+     16.248,
+     -22.903
+    ],
+    [
+     15.432,
+     -22.513
+    ],
+    [
+     12.355,
+     -21.835
+    ],
+    [
+     13.794,
+     -21.314
+    ],
+    [
+     11.867,
+     -20.059
+    ]
+   ],
+   "from": 0,
+   "dur": 0.01,
+   "h": 0.0005,
+   "size": 12,
+   "drape": 0.015,
+   "color": "#3dff7a"
+  }
+ ],
+ "cards": [],
+ "sfx": [
+  [
+   "hook",
+   0.3,
+   "whoosh"
+  ]
+ ],
+ "fog_add": 0
+}
