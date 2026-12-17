@@ -1,0 +1,10 @@
+00 1.00 | Zero rivers flow all year in Saudi Arabia. | Zero rivers flow all year in Saudi Arabia.
+01 1.00 | It's bigger than Mexico, the largest country with no permanent river. | It's bigger than Mexico, the largest country with no permanent river.
+02 1.00 | It sits in the same dry belt as the Sahara. | It sits in the same dry belt as the Sahara.
+03 0.92 | Sinking air blocks clouds, leaving about four inches of rain a year. | Sinking air blocks clouds, leaving about 4 inches of rain a year.
+04 1.00 | Storms flood dry valleys called wadis, then the water vanishes. | Storms flood dry valleys called wadis, then the water vanishes.
+05 1.00 | Where does its water come from, then? | Where does its water come from then?
+06 1.00 | It pumps ancient water, rain that fell tens of thousands of years ago. | It pumps ancient water, rain, that fell tens of thousands of years ago.
+07 1.00 | It also turns seawater into drinking water, more than any other country. | It also turns seawater into drinking water, more than any other country.
+08 1.00 | It has oceans of oil, but it has to make its water. | It has oceans of oil, but it has to make its water.
+09 1.00 | Would you trade your rivers for that? | Would you trade your rivers for that?
