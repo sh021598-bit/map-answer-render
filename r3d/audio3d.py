@@ -125,5 +125,11 @@ VF=cfg.get('voice_fx',"highpass=f=75,equalizer=f=140:t=q:w=1:g=2,equalizer=f=320
 fc=(f"[0:a]{VF},asplit=2[v][sc];[1:a]volume=0.32[m];[m][sc]sidechaincompress=threshold=0.03:ratio=6:attack=20:release=300[md];"
     f"[2:a]volume=0.35[s];[v][md][s]amix=inputs=3:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=9,aresample=48000,aformat=channel_layouts=stereo[out]")
 subprocess.run(['ffmpeg','-y','-v','error','-i','voice_raw.wav','-i','music.wav','-i','sfx.wav','-filter_complex',fc,'-map','[out]','-ar','48000','final_audio.wav'],check=True)
+# 2차 보정: 짧은·말 적은 영상은 1회 loudnorm 이 -16 LUFS 아래로 떨어진다(021 = -16.1, qc 기준 -16~-12) → 실측해 -14 로 맞춤
+m=re.findall(r'I:\s+(-?[\d.]+) LUFS',subprocess.run(['ffmpeg','-hide_banner','-nostats','-i','final_audio.wav','-af','ebur128','-f','null','-'],capture_output=True,text=True).stderr)
+if m and abs(float(m[-1])+14)>0.5:
+    g=-14-float(m[-1]); os.replace('final_audio.wav','final_audio_pre.wav')
+    subprocess.run(['ffmpeg','-y','-v','error','-i','final_audio_pre.wav','-af',f'volume={g:.2f}dB,alimiter=limit=0.84:level=false','-ar','48000','final_audio.wav'],check=True)
+    print('loudness fix',m[-1],'->',f'{g:+.2f}dB')
 json.dump(dict(total=round(TOT,3),lines=lines),open('data/timeline.json','w'),indent=0)
 print('total',round(TOT,1))
