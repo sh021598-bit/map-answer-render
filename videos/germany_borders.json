@@ -32,35 +32,35 @@
   },
   "netherlands": {
    "admin": "Netherlands",
-   "color": "#f2c94c"
+   "color": "#ffc400"
   },
   "denmark": {
    "admin": "Denmark",
-   "color": "#f2c94c"
+   "color": "#ffc400"
   },
   "poland": {
    "admin": "Poland",
-   "color": "#f2c94c"
+   "color": "#ffc400"
   },
   "czechia": {
    "admin": "Czechia",
-   "color": "#f2c94c"
+   "color": "#ffc400"
   },
   "austria": {
    "admin": "Austria",
-   "color": "#f2c94c"
+   "color": "#ffc400"
   },
   "switzerland": {
    "admin": "Switzerland",
-   "color": "#f2c94c"
+   "color": "#ffc400"
   },
   "france": {
    "admin": "France",
-   "color": "#f2c94c"
+   "color": "#ffc400"
   },
   "belgium": {
    "admin": "Belgium",
-   "color": "#f2c94c"
+   "color": "#ffc400"
   },
   "luxembourg": {
    "admin": "Luxembourg",
@@ -86,25 +86,25 @@
   "hook": [
    [
     10.6,
-    51.6
+    51.5
    ],
-   22,
-   58,
+   44,
+   60,
    0
   ],
   "end": [
    [
-    10.4,
-    51.4
+    10.2,
+    52.9
    ],
-   21,
-   58,
+   42,
+   60,
    0
   ]
  },
  "orbit": {
-  "hook": 3,
-  "end": 2
+  "hook": 2,
+  "end": 1
  },
  "tint": {
   "hook": {
@@ -112,14 +112,14 @@
   },
   "end": {
    "germany": 1,
-   "netherlands": 0.7,
-   "denmark": 0.7,
-   "poland": 0.7,
-   "czechia": 0.7,
-   "austria": 0.7,
-   "switzerland": 0.7,
-   "france": 0.7,
-   "belgium": 0.7,
+   "netherlands": 1,
+   "denmark": 1,
+   "poland": 1,
+   "czechia": 1,
+   "austria": 1,
+   "switzerland": 1,
+   "france": 1,
+   "belgium": 1,
    "luxembourg": 1
   }
  },
@@ -156,7 +156,7 @@
    [
     "DENMARK",
     9.2,
-    55.9,
+    55.3,
     3.175
    ],
    [
@@ -179,8 +179,8 @@
    ],
    [
     "SWITZERLAND",
-    8.1,
-    46.8,
+    8.4,
+    47.4,
     8.175
    ],
    [
@@ -257,7 +257,7 @@
     ]
    ],
    "from": 1.875,
-   "size": 1.0
+   "size": 3.4
   },
   {
    "type": "flags",
@@ -270,7 +270,7 @@
     ]
    ],
    "from": 3.125,
-   "size": 1.0
+   "size": 3.4
   },
   {
    "type": "flags",
@@ -283,7 +283,7 @@
     ]
    ],
    "from": 4.375,
-   "size": 1.0
+   "size": 3.4
   },
   {
    "type": "flags",
@@ -296,7 +296,7 @@
     ]
    ],
    "from": 5.625,
-   "size": 1.0
+   "size": 3.4
   },
   {
    "type": "flags",
@@ -309,7 +309,7 @@
     ]
    ],
    "from": 6.875,
-   "size": 1.0
+   "size": 3.4
   },
   {
    "type": "flags",
@@ -322,7 +322,7 @@
     ]
    ],
    "from": 8.125,
-   "size": 1.0
+   "size": 3.4
   },
   {
    "type": "flags",
@@ -335,7 +335,7 @@
     ]
    ],
    "from": 9.375,
-   "size": 1.0
+   "size": 3.4
   },
   {
    "type": "flags",
@@ -348,7 +348,7 @@
     ]
    ],
    "from": 10.625,
-   "size": 1.0
+   "size": 3.4
   },
   {
    "type": "flags",
@@ -361,7 +361,7 @@
     ]
    ],
    "from": 0.6,
-   "size": 1.0
+   "size": 3.4
   }
  ],
  "sfx": [

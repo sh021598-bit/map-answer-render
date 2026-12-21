@@ -1,0 +1,2 @@
+00 1.00 | Count every country that borders Germany, | count every country that borders Germany.
+01 1.00 | including the tiny one. | including the tiny one.
