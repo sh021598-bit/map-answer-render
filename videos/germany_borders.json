@@ -1,0 +1,414 @@
+{
+ "id": "021-germany_borders",
+ "title": "How many countries border Germany?",
+ "format": "E21-a",
+ "globe": false,
+ "tail": 0.3,
+ "bgm": "bright",
+ "color0": true,
+ "prop_sfx": false,
+ "sea": {
+  "deep": "#0f4c6e",
+  "shallow": "#2fa9b9",
+  "fog": "#0f4c6e",
+  "bg": "#0f4c6e"
+ },
+ "region": {
+  "lon": [
+   1,
+   21
+  ],
+  "lat": [
+   44.5,
+   58
+  ],
+  "nx": 800,
+  "smooth": 1.0
+ },
+ "countries": {
+  "germany": {
+   "admin": "Germany",
+   "color": "#ff5a1f"
+  },
+  "netherlands": {
+   "admin": "Netherlands",
+   "color": "#f2c94c"
+  },
+  "denmark": {
+   "admin": "Denmark",
+   "color": "#f2c94c"
+  },
+  "poland": {
+   "admin": "Poland",
+   "color": "#f2c94c"
+  },
+  "czechia": {
+   "admin": "Czechia",
+   "color": "#f2c94c"
+  },
+  "austria": {
+   "admin": "Austria",
+   "color": "#f2c94c"
+  },
+  "switzerland": {
+   "admin": "Switzerland",
+   "color": "#f2c94c"
+  },
+  "france": {
+   "admin": "France",
+   "color": "#f2c94c"
+  },
+  "belgium": {
+   "admin": "Belgium",
+   "color": "#f2c94c"
+  },
+  "luxembourg": {
+   "admin": "Luxembourg",
+   "color": "#ff2e88"
+  }
+ },
+ "borders": {},
+ "lines": [
+  [
+   "hook",
+   "Count every country that borders Germany,"
+  ],
+  [
+   "end",
+   "including the tiny one."
+  ]
+ ],
+ "hold": {
+  "hook": 9.8,
+  "end": 2.0
+ },
+ "shots": {
+  "hook": [
+   [
+    10.6,
+    51.6
+   ],
+   22,
+   58,
+   0
+  ],
+  "end": [
+   [
+    10.4,
+    51.4
+   ],
+   21,
+   58,
+   0
+  ]
+ },
+ "orbit": {
+  "hook": 3,
+  "end": 2
+ },
+ "tint": {
+  "hook": {
+   "germany": 1
+  },
+  "end": {
+   "germany": 1,
+   "netherlands": 0.7,
+   "denmark": 0.7,
+   "poland": 0.7,
+   "czechia": 0.7,
+   "austria": 0.7,
+   "switzerland": 0.7,
+   "france": 0.7,
+   "belgium": 0.7,
+   "luxembourg": 1
+  }
+ },
+ "lift": {},
+ "exaggerate": {
+  "hook": 1.6,
+  "end": 1.6
+ },
+ "badges": {},
+ "big": {
+  "hook": [
+   "COUNT:0:8:",
+   "HOW MANY BORDER GERMANY?"
+  ],
+  "end": [
+   "COUNT:8:9:",
+   "COUNTRIES BORDER GERMANY"
+  ]
+ },
+ "labels": {
+  "hook": [
+   [
+    "GERMANY",
+    10.4,
+    51.0,
+    0.0
+   ],
+   [
+    "NETHERLANDS",
+    5.6,
+    52.3,
+    1.925
+   ],
+   [
+    "DENMARK",
+    9.2,
+    55.9,
+    3.175
+   ],
+   [
+    "POLAND",
+    16.3,
+    52.3,
+    4.425
+   ],
+   [
+    "CZECHIA",
+    15.2,
+    49.8,
+    5.675
+   ],
+   [
+    "AUSTRIA",
+    14.2,
+    47.6,
+    6.925
+   ],
+   [
+    "SWITZERLAND",
+    8.1,
+    46.8,
+    8.175
+   ],
+   [
+    "FRANCE",
+    5.2,
+    48.0,
+    9.425
+   ],
+   [
+    "BELGIUM",
+    4.7,
+    50.6,
+    10.675
+   ]
+  ],
+  "end": [
+   [
+    "LUXEMBOURG",
+    6.1,
+    49.75,
+    0.7
+   ]
+  ]
+ },
+ "endcard": [
+  "THE MAP ANSWER",
+  "SUBSCRIBE FOR THE NEXT MAP"
+ ],
+ "props": [
+  {
+   "type": "drive",
+   "scene": "hook",
+   "path": [
+    [
+     10.4,
+     51.1
+    ],
+    [
+     10.401,
+     51.1
+    ]
+   ],
+   "from": 1.4,
+   "dur": 10.0,
+   "car": 0.001,
+   "color": "#ff5a1f"
+  },
+  {
+   "type": "drive",
+   "scene": "end",
+   "path": [
+    [
+     10.4,
+     51.1
+    ],
+    [
+     10.401,
+     51.1
+    ]
+   ],
+   "from": 0.7,
+   "dur": 0.2,
+   "car": 0.001,
+   "color": "#ff5a1f"
+  },
+  {
+   "type": "flags",
+   "scene": "hook",
+   "flag": "netherlands",
+   "at": [
+    [
+     5.6,
+     52.9
+    ]
+   ],
+   "from": 1.875,
+   "size": 1.0
+  },
+  {
+   "type": "flags",
+   "scene": "hook",
+   "flag": "denmark",
+   "at": [
+    [
+     9.2,
+     56.5
+    ]
+   ],
+   "from": 3.125,
+   "size": 1.0
+  },
+  {
+   "type": "flags",
+   "scene": "hook",
+   "flag": "poland",
+   "at": [
+    [
+     16.3,
+     52.9
+    ]
+   ],
+   "from": 4.375,
+   "size": 1.0
+  },
+  {
+   "type": "flags",
+   "scene": "hook",
+   "flag": "czechia",
+   "at": [
+    [
+     15.2,
+     50.4
+    ]
+   ],
+   "from": 5.625,
+   "size": 1.0
+  },
+  {
+   "type": "flags",
+   "scene": "hook",
+   "flag": "austria",
+   "at": [
+    [
+     14.2,
+     48.2
+    ]
+   ],
+   "from": 6.875,
+   "size": 1.0
+  },
+  {
+   "type": "flags",
+   "scene": "hook",
+   "flag": "switzerland",
+   "at": [
+    [
+     8.1,
+     47.4
+    ]
+   ],
+   "from": 8.125,
+   "size": 1.0
+  },
+  {
+   "type": "flags",
+   "scene": "hook",
+   "flag": "france",
+   "at": [
+    [
+     5.2,
+     48.6
+    ]
+   ],
+   "from": 9.375,
+   "size": 1.0
+  },
+  {
+   "type": "flags",
+   "scene": "hook",
+   "flag": "belgium",
+   "at": [
+    [
+     4.7,
+     51.2
+    ]
+   ],
+   "from": 10.625,
+   "size": 1.0
+  },
+  {
+   "type": "flags",
+   "scene": "end",
+   "flag": "luxembourg",
+   "at": [
+    [
+     6.1,
+     50.35
+    ]
+   ],
+   "from": 0.6,
+   "size": 1.0
+  }
+ ],
+ "sfx": [
+  [
+   "hook",
+   1.975,
+   "pop"
+  ],
+  [
+   "hook",
+   3.225,
+   "pop"
+  ],
+  [
+   "hook",
+   4.475,
+   "pop"
+  ],
+  [
+   "hook",
+   5.725,
+   "pop"
+  ],
+  [
+   "hook",
+   6.975,
+   "pop"
+  ],
+  [
+   "hook",
+   8.225,
+   "pop"
+  ],
+  [
+   "hook",
+   9.475,
+   "pop"
+  ],
+  [
+   "hook",
+   10.725,
+   "pop"
+  ],
+  [
+   "end",
+   0.78,
+   "pop"
+  ]
+ ]
+}

@@ -29,6 +29,13 @@ function flagTex(kind){const c=document.createElement('canvas');c.width=192;c.he
   else if(kind==='colombia') bands(['#fcd116','#fcd116','#003893','#ce1126']);
   else if(kind==='panama'){g.fillStyle='#fff';g.fillRect(0,0,192,128);g.fillStyle='#d21034';g.fillRect(96,0,96,64);g.fillStyle='#005293';g.fillRect(0,64,96,64);
     const st=(cx,cy,col)=>{g.fillStyle=col;g.beginPath();for(let i=0;i<10;i++){const a=-Math.PI/2+i*Math.PI/5,rr=i%2?6:15;g.lineTo(cx+rr*Math.cos(a),cy+rr*Math.sin(a))}g.fill()};st(48,32,'#005293');st(144,96,'#d21034')}
+  else if(kind==='poland') bands(['#ffffff','#dc143c']);
+  else if(kind==='austria') bands(['#c8102e','#ffffff','#c8102e']);
+  else if(kind==='netherlands') bands(['#ae1c28','#ffffff','#21468b']);
+  else if(kind==='luxembourg') bands(['#ef3340','#ffffff','#00a3e0']);
+  else if(kind==='belgium'){g.fillStyle='#000';g.fillRect(0,0,64,128);g.fillStyle='#fdda24';g.fillRect(64,0,64,128);g.fillStyle='#ef3340';g.fillRect(128,0,64,128)}
+  else if(kind==='czechia'){g.fillStyle='#fff';g.fillRect(0,0,192,64);g.fillStyle='#d7141a';g.fillRect(0,64,192,64);g.fillStyle='#11457e';g.beginPath();g.moveTo(0,0);g.lineTo(96,64);g.lineTo(0,128);g.fill()}
+  else if(kind==='switzerland'){g.fillStyle='#da291c';g.fillRect(0,0,192,128);g.fillStyle='#fff';g.fillRect(84,28,24,72);g.fillRect(60,52,72,24)}
   else if(kind==='russia') bands(['#ffffff','#0039a6','#d52b1e']);
   else if(kind==='ussr'){g.fillStyle='#cc0000';g.fillRect(0,0,192,128);g.fillStyle='#ffd700';g.beginPath();for(let i=0;i<10;i++){const a=-Math.PI/2+i*Math.PI/5,rr=i%2?4:10;g.lineTo(34+rr*Math.cos(a),22+rr*Math.sin(a))}g.fill();
     g.strokeStyle='#ffd700';g.lineWidth=5;g.beginPath();g.arc(36,52,12,0.3,Math.PI*1.25);g.stroke();g.beginPath();g.moveTo(26,64);g.lineTo(46,42);g.stroke()}
