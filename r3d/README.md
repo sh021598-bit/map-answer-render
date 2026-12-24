@@ -21,3 +21,9 @@
 
 긴 렌더(고급 룩 프레임당 ~7초): `node render.js frames 30 0 600 & node render.js frames 30 600` (중단돼도 다시 실행하면 이어서) →
 `ffmpeg -framerate 30 -i frames/%05d.jpg -i final_audio.wav -c:v libx264 -crf 18 -pix_fmt yuv420p -c:a aac -b:a 192k -shortest -movflags +faststart out.mp4`
+
+## 채워진 도장·음성 없는 줄 (2026-12-24, 022 `videos/brazil_fill.json`)
+- `"stamps":[{"scene","in":"brazil"(countries 키),"of":"Germany"(ADMIN),"n":24,"flag":"germany"|"#색","from":0.9,"dur":3.3,"first":true}]` — 한 나라를 실제 면적 그대로 다른 땅 위에 n개. `first` = 첫 도장은 0초부터. 소리는 자동(톡).
+- 큰 글자 `"big":{"장면":["STAMPS:","GERMANYS","BRAZIL ="]}` — 찍힌 수를 셈(그전엔 「?」), 셋째 칸은 윗줄.
+- 음성 없는 줄 `["장면","",5.3]` (초). 영상 전체가 무음이면 TTS 를 건너뛰고 job 의 voice 는 `voice/silent`.
+- `"zoom0":1.45` — 0.0초 카메라 거리 배수(기본 2.3).

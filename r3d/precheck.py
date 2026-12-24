@@ -14,14 +14,16 @@ def read(p):   # wav(PCM16·float32) → (float 배열, sr) — soundfile 없이
             a=np.frombuffer(b[i+8:i+8+n],'<f4' if fmt==3 else '<i2' if bits==16 else '<i4').astype(np.float32)
             return a.reshape(-1,ch).mean(1),sr
         i+=8+n+(n&1)
-def dur(i,txt):    # audio3d.load 과 같은 앞뒤 무음 자르기 (음성 없으면 audio3d.syl 로 추정)
+def dur(i,txt):
+    if not txt: return cfg['lines'][i][2]   # 음성 없는 줄 [장면,"",초]
+       # audio3d.load 과 같은 앞뒤 무음 자르기 (음성 없으면 audio3d.syl 로 추정)
     if not VD: return sum(max(1,len(re.findall(r'[aeiouy]+',w.lower())))+(3 if re.search(r'\d',w) else 0) for w in txt.split())/4.5
     a,sr=read(f'{VD}/{i:02d}.wav'); nz=np.where(np.abs(a)>0.02*np.abs(a).max())[0]
     return (min(len(a),nz[-1]+sr//50)-max(0,nz[0]-sr//100))/sr
 t=0.0; rows=[]
 for i,(sid,txt,*_) in enumerate(cfg['lines']):
     d=dur(i,txt); rows.append((sid,txt,t,t+d))
-    gap=0.12 if txt.endswith(',') else (0.35 if sid in('ask','end') else 0.22)
+    gap=0 if not txt else 0.12 if txt.endswith(',') else (0.35 if sid in('ask','end') else 0.22)
     nxt=cfg['lines'][i+1][0] if i+1<len(cfg['lines']) else None
     if nxt!=sid: gap+=cfg.get('hold',{}).get(sid,0)
     t+=d+gap
@@ -56,6 +58,7 @@ def cand(w,first):
     return (lw not in COMMON) if COMMON is not None else not first
 BADNAME=[]
 for nsid,ntxt,*nr in cfg['lines']:
+    if not ntxt: continue
     said={w.lower() for w,_ in toks(nr[0])} if nr and nr[0] else None   # 발음 철자 칸이 있으면 거기 남은 단어 = 철자가 안 바뀐 단어
     for w,fw in toks(ntxt):
         if cand(w,fw) and (said is None or w.lower() in said) and f'{w}({nsid})' not in BADNAME: BADNAME.append(f'{w}({nsid})')

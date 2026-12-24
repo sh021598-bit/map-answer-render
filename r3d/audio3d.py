@@ -4,6 +4,7 @@ import glob,json,re,subprocess,sys,os,numpy as np,soundfile as sf
 cfg=json.load(open(sys.argv[1])); VD=sys.argv[2] if len(sys.argv)>2 else None
 SR=48000
 def load(i,txt):
+    if not txt: return np.zeros(int(cfg['lines'][i][2]*SR),np.float32),0   # 음성 없는 줄: ["장면","",초] (2026-12-24 022)
     if VD:
         a,sr=sf.read(f'{VD}/{i:02d}.wav',dtype='float32')
     else:
@@ -18,13 +19,13 @@ def syl(w): return max(1,len(re.findall(r'[aeiouy]+',w.lower())))+(3 if re.searc
 WH=json.load(open(f'{VD}/words.json')) if VD and os.path.exists(f'{VD}/words.json') else None
 chunks=[];t=0.0;lines=[]
 for i,ln in enumerate(cfg['lines']):
-    sid,txt=ln[0],ln[1]; a,off=load(i,ln[2] if len(ln)>2 else txt); dur=len(a)/SR; words=txt.split(); wts=[syl(w)+0.3 for w in words]; tot=sum(wts); acc=t; ws=[]
+    sid,txt=ln[0],ln[1]; a,off=load(i,ln[2] if txt and len(ln)>2 else txt); dur=len(a)/SR; words=txt.split(); wts=[syl(w)+0.3 for w in words]; tot=sum(wts); acc=t; ws=[]
     WJ=WH[i] if WH and len(WH[i])==len(words) else None   # Whisper 단어 타이밍(단어 수 일치할 때만)
     for k,(w,x) in enumerate(zip(words,wts)):
         if WJ: ws.append([w,round(t+max(0,WJ[k][1]-off),3),round(t+max(0,min(dur,WJ[k][2]-off)),3)]); continue
         d=dur*x/tot; ws.append([w,round(acc,3),round(acc+d,3)]); acc+=d
     lines.append(dict(scene=sid,text=txt,t0=round(t,3),t1=round(t+dur,3),words=ws))
-    gap=0.12 if txt.endswith(',') else (0.35 if sid in('ask','end') else 0.22)
+    gap=0 if not txt else 0.12 if txt.endswith(',') else (0.35 if sid in('ask','end') else 0.22)
     nxt=cfg['lines'][i+1][0] if i+1<len(cfg['lines']) else None
     if nxt!=sid: gap+=cfg.get('hold',{}).get(sid,0)   # 장면 끝 여유(소품 연출 시간)
     chunks+=[a,np.zeros(int(gap*SR),np.float32)]; t+=dur+gap
@@ -103,6 +104,11 @@ for p in (cfg.get('props',[]) if cfg.get('prop_sfx',os.path.exists(f'{AU}/sfx/co
         samp('march',st,0.25,min(4.0,p['march'][1]-p['march'][0]))
     elif k in PROP_SFX:
         f,g,loop=PROP_SFX[k]; samp(f,st,g,min(p.get('dur',3.0),4.0) if loop else None)
+# 채워진 도장(stamps) — 찍힐 때마다 톡 (0.11초보다 촘촘하면 건너뜀)
+for g_ in (json.load(open('data/stamps.json')) if cfg.get('stamps') else []):
+    last=-9
+    for x in g_['t']:
+        if x-last>=0.11: samp('pluck',T0[g_['scene']]+x,0.28); last=x
 # 지도 밖 장면 카드(cards.js) — 들어올 때 휙, 막대마다 톡 (끄기: 설정 "card_sfx": false)
 for c in (cfg.get('cards',[]) if cfg.get('card_sfx',True) else []):
     if c.get('scene') not in T0: continue

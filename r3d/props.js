@@ -29,6 +29,8 @@ function flagTex(kind){const c=document.createElement('canvas');c.width=192;c.he
   else if(kind==='colombia') bands(['#fcd116','#fcd116','#003893','#ce1126']);
   else if(kind==='panama'){g.fillStyle='#fff';g.fillRect(0,0,192,128);g.fillStyle='#d21034';g.fillRect(96,0,96,64);g.fillStyle='#005293';g.fillRect(0,64,96,64);
     const st=(cx,cy,col)=>{g.fillStyle=col;g.beginPath();for(let i=0;i<10;i++){const a=-Math.PI/2+i*Math.PI/5,rr=i%2?6:15;g.lineTo(cx+rr*Math.cos(a),cy+rr*Math.sin(a))}g.fill()};st(48,32,'#005293');st(144,96,'#d21034')}
+  else if(kind==='germany') bands(['#111111','#dd0000','#ffce00']);
+  else if(kind==='portugal'){g.fillStyle='#da291c';g.fillRect(0,0,192,128);g.fillStyle='#046a38';g.fillRect(0,0,77,128);g.fillStyle='#ffe900';g.beginPath();g.arc(77,64,25,0,7);g.fill();g.fillStyle='#da291c';g.fillRect(64,48,26,32);g.fillStyle='#fff';g.fillRect(70,54,14,20)}
   else if(kind==='poland') bands(['#ffffff','#dc143c']);
   else if(kind==='austria') bands(['#c8102e','#ffffff','#c8102e']);
   else if(kind==='netherlands') bands(['#ae1c28','#ffffff','#21468b']);
@@ -270,5 +272,5 @@ function update(t,s,ls,EX){
       break}
     case 'pricetag':{const u=ls-(p.from||0);it.tag.position.set(it.v.x,(p.h||1.2)+Math.sin(ls*1.8)*0.03,it.v.z);it.tag.lookAt(X.cam.position);it.tag.rotation.z+=Math.sin(ls*2.2)*0.08;it.tag.scale.setScalar(popS(u/0.45));break}
     }}}
-return {update,driveOf:s=>CFG.props.find(p=>p.type==='drive'&&p.scene===s)};
+return {flagTex,update,driveOf:s=>CFG.props.find(p=>p.type==='drive'&&p.scene===s)};
 }

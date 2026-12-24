@@ -1,0 +1,168 @@
+{
+ "id": "022-brazil_fill",
+ "title": "How many Germanys fit in Brazil?",
+ "format": "E21-b",
+ "globe": false,
+ "tail": 0.3,
+ "bgm": "bright",
+ "color0": true,
+ "prop_sfx": false,
+ "sea": {
+  "deep": "#1f7f95",
+  "shallow": "#48cbd3",
+  "fog": "#1f7f95",
+  "bg": "#1f7f95"
+ },
+ "region": {
+  "lon": [
+   -84,
+   -30
+  ],
+  "lat": [
+   -37,
+   14
+  ],
+  "nx": 900,
+  "smooth": 1.0
+ },
+ "countries": {
+  "brazil": {
+   "admin": "Brazil",
+   "color": "#ff7a1a"
+  }
+ },
+ "borders": {},
+ "lines": [
+  [
+   "hook",
+   "",
+   5.3
+  ],
+  [
+   "uk",
+   "",
+   5.3
+  ],
+  [
+   "end",
+   "",
+   6.2
+  ]
+ ],
+ "stamps": [
+  {
+   "scene": "hook",
+   "in": "brazil",
+   "of": "Germany",
+   "n": 24,
+   "flag": "germany",
+   "from": 0.9,
+   "dur": 3.3,
+   "first": true
+  },
+  {
+   "scene": "uk",
+   "in": "brazil",
+   "of": "United Kingdom",
+   "n": 35,
+   "flag": "#d4122e",
+   "from": 0.6,
+   "dur": 3.6
+  },
+  {
+   "scene": "end",
+   "in": "brazil",
+   "of": "Portugal",
+   "n": 92,
+   "flag": "portugal",
+   "from": 0.6,
+   "dur": 3.9
+  }
+ ],
+ "shots": {
+  "hook": [
+   [
+    -54,
+    -13
+   ],
+   47,
+   62,
+   0
+  ],
+  "uk": [
+   [
+    -54,
+    -13
+   ],
+   45,
+   62,
+   0
+  ],
+  "end": [
+   [
+    -54,
+    -13
+   ],
+   47,
+   62,
+   0
+  ]
+ },
+ "orbit": {
+  "hook": 2,
+  "uk": -3,
+  "end": 2
+ },
+ "tint": {
+  "hook": {
+   "brazil": 1
+  },
+  "uk": {
+   "brazil": 1
+  },
+  "end": {
+   "brazil": 1
+  }
+ },
+ "lift": {
+  "hook": {
+   "brazil": 0.6
+  },
+  "uk": {
+   "brazil": 0.6
+  },
+  "end": {
+   "brazil": 0.6
+  }
+ },
+ "exaggerate": {
+  "hook": 1.5,
+  "uk": 1.5,
+  "end": 1.5
+ },
+ "badges": {},
+ "big": {
+  "hook": [
+   "STAMPS:",
+   "GERMANYS",
+   "BRAZIL ="
+  ],
+  "uk": [
+   "STAMPS:",
+   "UNITED KINGDOMS",
+   "BRAZIL ="
+  ],
+  "end": [
+   "STAMPS:",
+   "PORTUGALS",
+   "BRAZIL ="
+  ]
+ },
+ "labels": {},
+ "endcard": [
+  "THE MAP ANSWER",
+  "SUBSCRIBE FOR THE NEXT MAP"
+ ],
+ "props": [],
+ "zoom0": 1.45
+}
