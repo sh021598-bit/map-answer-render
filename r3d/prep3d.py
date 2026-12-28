@@ -3,7 +3,20 @@
 # 나라 ID·육지 마스크 = Natural Earth 50m → data/grid.png (G=ID*40, B=육지), data/coast.png, data/meta.json
 import json,math,sys,io,os,urllib.request,numpy as np
 from PIL import Image,ImageDraw,ImageFilter
-cfg=json.load(open(sys.argv[1])); R=cfg['region']
+cfg=json.load(open(sys.argv[1]))
+# 여러 지역 (regions, 2026-12-28 023): "regions":[{"scenes":[…],"region":{…}}] — 지역마다 이 스크립트를 따로 돌려 data/r0·r1… 에 넣는다 (나라 = 그 장면 tint 에 있는 것만). render.js 가 장면에 맞는 쪽을 연다
+if cfg.get('regions'):
+    import subprocess
+    for i,g in enumerate(cfg['regions']):
+        d=f'data/r{i}'; os.makedirs(d+'/data',exist_ok=True); os.makedirs('cache',exist_ok=True)
+        for f in ('world50.json','cache'):
+            if not os.path.lexists(f'{d}/{f}'): os.symlink(os.path.abspath(f),f'{d}/{f}')
+        use=[k for sc in g['scenes'] for k in cfg['tint'].get(sc,{})]
+        c={k:v for k,v in cfg.items() if k!='regions'}
+        c.update(region=g['region'],region_scenes=g['scenes'],countries={k:cfg['countries'][k] for k in dict.fromkeys(use)},props=[p for p in cfg.get('props',[]) if p['scene'] in g['scenes']])
+        json.dump(c,open(d+'/data/config.json','w')); subprocess.run([sys.executable,os.path.abspath(__file__),'data/config.json'],cwd=d,check=True)
+    sys.exit()
+R=cfg['region']
 LON0,LON1=R['lon']; LAT0,LAT1=R['lat']; NX=R.get('nx',560)
 def my(lat): return math.degrees(math.log(math.tan(math.pi/4+math.radians(lat)/2)))
 Y0,Y1=my(LAT0),my(LAT1); NY=int(NX*(Y1-Y0)/(LON1-LON0))

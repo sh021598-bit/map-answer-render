@@ -42,10 +42,11 @@ import {makeCards,CARD_CSS} from './cards.js';
 {const st=document.createElement('style');st.textContent=CARD_CSS;document.head.appendChild(st)}
 const W=1080,H=1920;
 const J=async u=>(await fetch(u)).json();
-const CFG=await J('data/config.json'), meta=await J('data/meta.json'), TL=await J('data/timeline.json');
-const HB=new Float32Array(await (await fetch('data/height.bin')).arrayBuffer());
+const DD=(r=>r?`data/r${r}/data/`:'data/')(new URLSearchParams(location.search).get('r'));   // 여러 지역(regions): 쪽마다 자기 지역 자료
+const CFG=await J(DD+'config.json'), meta=await J(DD+'meta.json'), TL=await J('data/timeline.json');
+const HB=new Float32Array(await (await fetch(DD+'height.bin')).arrayBuffer());
 async function px(src){const im=new Image();im.src=src;await im.decode();const c=document.createElement('canvas');c.width=im.width;c.height=im.height;const x=c.getContext('2d');x.drawImage(im,0,0);return x.getImageData(0,0,im.width,im.height).data}
-const grid=await px('data/grid.png'), coast=await px('data/coast.png');
+const grid=await px(DD+'grid.png'), coast=await px(DD+'coast.png');
 const {NX,NY}=meta, S=0.02, HS=0.5;
 const my=lat=>180/Math.PI*Math.log(Math.tan(Math.PI/4+lat*Math.PI/360));
 const g2w=(gx,gy)=>[(gx-NX/2)*S,(gy-NY/2)*S];
@@ -59,7 +60,7 @@ const scene=new THREE.Scene(); scene.fog=new THREE.Fog((CFG.sea&&CFG.sea.fog)||0
 const geo=new THREE.PlaneGeometry((NX-1)*S,(NY-1)*S,NX-1,NY-1); geo.rotateX(-Math.PI/2);
 const pos=geo.attributes.position, N=pos.count, col=new Float32Array(N*3), base=new Float32Array(N), baseCol=new Float32Array(N*3), cid=new Uint8Array(N), rowOf=new Float32Array(N);
 const C=(h)=>new THREE.Color(h);
-const landA=new Uint8Array(N), SL=CFG.sea_level||null, EV=SL?new Float32Array(await (await fetch('data/elev.bin')).arrayBuffer()):null, SLC=new THREE.Color((SL&&SL.color)||'#a8b86a'), SLS=new THREE.Color('#123a5e');   // sea_level: {장면: 미터(음수=바다가 빠짐·양수=잠김), color} — 2026-12-03 016
+const landA=new Uint8Array(N), SL=CFG.sea_level||null, EV=SL?new Float32Array(await (await fetch(DD+'elev.bin')).arrayBuffer()):null, SLC=new THREE.Color((SL&&SL.color)||'#a8b86a'), SLS=new THREE.Color('#123a5e');   // sea_level: {장면: 미터(음수=바다가 빠짐·양수=잠김), color} — 2026-12-03 016
 const SEA=CFG.sea||{}, SEA_D=C(SEA.deep||'#0b1b33'),SEA_S=C(SEA.shallow||'#1d4f7a'),LAND_L=C('#d8cdb8'),LAND_M=C('#c2b49a'),LAND_H=C('#efe9df');
 const tmp=new THREE.Color();
 for(let i=0;i<N;i++){const gx=i%NX, gy=Math.floor(i/NX), p=(gy*NX+gx)*4;
@@ -120,7 +121,7 @@ const groundAtW=(x,z)=>{const gx=Math.max(0,Math.min(NX-1,Math.round(x/S+NX/2)))
 const ctx={ENV,THREE,scene,CFG,meta,HL,cid,base,NX,NY,S,ll2w,ll2g,g2w,heightAt,groundAtW,bigRing,ease,T0,T1,cur,cam};
 const props=await makeProps(ctx);
 // 채워진 도장 (stamps): prep3d 가 옮겨 둔 나라 윤곽을 국기 무늬로 정점 색에 찍는다 — 지형에 저절로 붙고 땅 밖은 잘림 (2026-12-24 022)
-const STP=CFG.stamps?await J('data/stamps.json'):[]; STP.forEach((g,gi)=>{const id=meta.ids[CFG.stamps[gi].in], fl=props.flagTex(g.flag).image, lin=new THREE.Color();
+const STP=CFG.stamps?await J(DD+'stamps.json'):[]; STP.forEach((g,gi)=>{const id=meta.ids[CFG.stamps[gi].in], fl=props.flagTex(g.flag).image, lin=new THREE.Color();
   const cv=document.createElement('canvas');cv.width=NX;cv.height=NY;const x=cv.getContext('2d',{willReadFrequently:true});
   g.st=g.rings.map(rs=>{const all=rs.flat(), bx=j=>[Math.min(...all.map(p=>p[j])),Math.max(...all.map(p=>p[j]))], [ax,ay]=bx(0),[cy,dy]=bx(1);
     x.clearRect(0,0,NX,NY);x.save();x.beginPath();rs.forEach(r=>{r.forEach((p,k)=>k?x.lineTo(p[0],p[1]):x.moveTo(p[0],p[1]));x.closePath()});x.clip();x.drawImage(fl,ax,cy,ay-ax,dy-cy);x.restore();
@@ -163,8 +164,8 @@ function bendMat(m){if(!m||m.userData.bent)return;m.userData.bent=true;
         {vec3 mk=texture2D(uMask,vMapUv).rgb; diffuseColor.rgb=mix(diffuseColor.rgb,uC0,mk.r*uT.x*0.85); diffuseColor.rgb=mix(diffuseColor.rgb,uC1,mk.g*uT.y*0.85); diffuseColor.rgb=mix(diffuseColor.rgb,uC2,mk.b*uT.z*0.85);}`)}};
   m.customProgramCacheKey=()=>'bend'+(m.userData.tintMask?'T':'');}
 // 세계 배경: 지역 지형 아래(바다 -0.15)에 깔고, 육지는 변위로 0.01 까지 올린다
-const TL_=new THREE.TextureLoader(); const wtex=TL_.load('data/world.jpg'); wtex.colorSpace=THREE.SRGBColorSpace; wtex.anisotropy=8;
-const wland=TL_.load('data/worldland.png'), wmask=TL_.load('data/worldmask.png');
+const TL_=new THREE.TextureLoader(); const wtex=TL_.load(DD+'world.jpg'); wtex.colorSpace=THREE.SRGBColorSpace; wtex.anisotropy=8;
+const wland=TL_.load(DD+'worldland.png'), wmask=TL_.load(DD+'worldmask.png');
 const WWd=360*kx, WHd=2*meta.WYM*kz, [wcx]=ll2w(meta.LC,0), wcz=(()=>{const gy=meta.Y1/(meta.Y1-meta.Y0)*(NY-1);return (gy-NY/2)*S})();
 const wgeo=new THREE.PlaneGeometry(WWd,WHd,640,740); wgeo.rotateX(-Math.PI/2);
 const wkeys=meta.wkeys||[]; const tintU={uMask:{value:wmask},uT:{value:new THREE.Vector3()},uC0:{value:new THREE.Color()},uC1:{value:new THREE.Color()},uC2:{value:new THREE.Color()}};
@@ -185,10 +186,10 @@ const atmo=new THREE.Mesh(new THREE.SphereGeometry(RG*1.12,96,64),new THREE.Shad
 const globeU=(t)=>Math.min(1,t/GT);
 let EX=1;
 window.frame=(t)=>{
-  const s=sceneAt(t), i=sc.indexOf(s), prev=sc[Math.max(0,i-1)], u=ease((t-T0[s])/1.6);
+  const s=sceneAt(t), i0=sc.indexOf(s), prev=sc[Math.max(0,i0-1)], RS=CFG.region_scenes, i=RS&&!RS.includes(prev)?0:i0, u=ease((t-T0[s])/1.6);   // 지역이 바뀌는 장면 = 컷(첫 장면처럼 위에서 시작)
   const orbit=(CFG.orbit||{})[s]||0, ls=t-T0[s], sd=T1[s]-T0[s];
   const a=shotPose(i?prev:sc[sc.length-1],i?((CFG.orbit||{})[prev]||0):0), b=shotPose(s,orbit*ease(ls/sd)); if(i===0){a.t.copy(b.t);a.c.copy(b.t);a.c.y+=b.c.distanceTo(b.t)*(CFG.zoom0||2.3);a.c.z+=0.01}  // 바로 위 높은 곳 → 비스듬한 첫 샷 (지구본 급강하와 같은 방향)
-  const k=i===0?1-Math.pow(1-Math.min(1,Math.max(0,t-MT)/1.7),3):u; const tg=a.t.clone().lerp(b.t,k), cp=a.c.clone().lerp(b.c,k);
+  const k=i===0?1-Math.pow(1-Math.min(1,Math.max(0,(RS?ls:t)-MT)/1.7),3):u; const tg=a.t.clone().lerp(b.t,k), cp=a.c.clone().lerp(b.c,k);
   const drift=ls*0.03; cp.x+=Math.sin(drift)*0.25; cp.z+=Math.cos(drift)*0.1;
   if(t<GT){ // 지구본 → 지역: 회전이 멈추며 카메라가 지구 중심 위에서 지역 바로 위로 급강하, 동시에 세계가 평평하게 펴짐
     const gu=globeU(t), sm=(e0,e1,x)=>{x=Math.min(1,Math.max(0,(x-e0)/(e1-e0)));return x*x*(3-2*x)};
@@ -204,7 +205,7 @@ window.frame=(t)=>{
   for(const key in HL){const tgtT=(tintS[s]?.[key]||0), tgtL=(liftS[s]?.[key]||0);
     const v=Math.min(1,ls/0.9); const pT=i?(tintS[prev]?.[key]||0):0, pL=i?(liftS[prev]?.[key]||0):0;
     cur[key].tint=pT+(tgtT-pT)*ease(v); cur[key].lift=pL+(tgtL-pL)*ease(v);}
-  if(i===0){const f=sc[0],c0=CFG.color0!==false;for(const key in HL){if(tintS[f]?.[key]){const tv=tintS[f][key];cur[key].lift=(liftS[f]?.[key]||0)*(c0?1:ease((t-0.6)/1.4));cur[key].tint=c0?tv:ease((t-0.4)/1.0)}}}   // 0.0초부터 색·들림 다 들어온 채로 (2026-12-07 수리, 옛 램프는 "color0": false)
+  if(i===0){const f=s,c0=CFG.color0!==false;for(const key in HL){if(tintS[f]?.[key]){const tv=tintS[f][key];cur[key].lift=(liftS[f]?.[key]||0)*(c0?1:ease((t-0.6)/1.4));cur[key].tint=c0?tv:ease((t-0.4)/1.0)}}}   // 0.0초부터 색·들림 다 들어온 채로 (2026-12-07 수리, 옛 램프는 "color0": false)
   col.set(baseCol);
   const exS=CFG.exaggerate||{}; const exNow=(exS[s]||1), exPrev=i?(exS[prev]||1):1; EX=exPrev+(exNow-exPrev)*ease(ls/1.4);
   for(let j=0;j<N;j++) P[j*3+1]=base[j]>0.03?base[j]*EX:base[j];
@@ -226,17 +227,17 @@ window.frame=(t)=>{
   props.update(t,s,ls,EX);
   grade.uniforms.t.value=t; const CK=cards.html(t); if(CK.cover<0.999) comp.render();   // 카드가 다 덮으면 3D 렌더 건너뜀
   // ---------- overlay ----------
-  let html=`<div class="scrT"></div><div class="scrB"></div>`;
+  let html=`<div class="scrT"></div><div class="scrB"${CFG.shade_b!==undefined?` style="opacity:${CFG.shade_b}"`:''}></div>`;
   const pop=(t0)=>{const v=Math.max(0,Math.min(1,(t-t0)/0.35));const sc_=0.6+0.4*(1-Math.pow(1-v,3))+Math.sin(v*Math.PI)*0.08;return `opacity:${v};transform:scale(${sc_.toFixed(3)})`};
   const B=CFG.badges[s]; if(B){const base_=s.replace(/\d+$/,'');const t0=T0[base_]??T0[s];html+=`<div class="badge" style="${pop(t0)}"><div class="n">${B[0]}</div><div><div class="t">${B[1]}</div><div class="s">${B[2]}</div></div></div>`}
   const G=(CFG.big||{})[s]; if(G){let txt=G[0];const m=txt.match(/^COUNT:(\d+):(\d+):(.*)$/);
-    if(m){const dp=props.driveOf(s);const v=+m[1]+(+m[2]-+m[1])*(dp?Math.max(0,Math.min(1,(ls-dp.from)/dp.dur)):1);txt=Math.round(v).toLocaleString('en-US')+m[3]}
+    if(m){const dp=props.driveOf(s);const v=+m[1]+(+m[2]-+m[1])*(dp?Math.max(0,Math.min(1,(ls-dp.from)/dp.dur)):1);txt=(RS&&dp&&ls<dp.from?'?':Math.round(v).toLocaleString('en-US'))+m[3]}
     if(txt.startsWith('STAMPS:')){const c=stampCount(s,ls);txt=(c||'?')+txt.slice(7)}   // 도장 수를 그대로 셈 (찍히기 전엔 ?)
-    html+=`<div class="big" style="${G[2]?'top:190px;':''}${i?pop(T0[s]+0.2):'opacity:1;transform:scale(1)'}">${G[2]?`<div class="top">${G[2]}</div>`:''}${txt}<small${G[2]?' class="eq"':''}>${G[1]}</small></div>`} // 첫 장면 훅은 0초부터 = 썸네일 프레임
+    html+=`<div class="big" style="${G[2]?'top:190px;':''}${i&&!(RS&&G[2]&&G[2]===((CFG.big||{})[prev]||[])[2])?pop(T0[s]+0.2):'opacity:1;transform:scale(1)'}">${G[2]?`<div class="top">${G[2]}</div>`:''}${txt}<small${G[2]?' class="eq"':''}>${G[1]}</small></div>`} // 첫 장면 훅은 0초부터 = 썸네일 프레임
   for(const [txt,lo,la,c0,c1] of (CFG.labels||{})[s]||[]){if(ls<(c0||0.5)||(c1&&ls>c1))continue;const [x,z]=ll2w(lo,la);const v=new THREE.Vector3(x,groundAtW(x,z)+0.08,z).project(cam);const ty=(1-v.y)/2*H;if(ty>1300||ty<300||v.z>1)continue;
-    html+=`<div class="tag" style="left:${((v.x+1)/2*W).toFixed(0)}px;top:${((1-v.y)/2*H).toFixed(0)}px;opacity:${Math.min(1,(ls-(c0||0.5))/0.4).toFixed(2)}">${txt}</div>`}
+    html+=`<div class="tag" style="${CFG.label_px?`font-size:${CFG.label_px}px;`:''}left:${((v.x+1)/2*W).toFixed(0)}px;top:${((1-v.y)/2*H).toFixed(0)}px;opacity:${Math.min(1,(ls-(c0||0.5))/0.4).toFixed(2)}">${txt}</div>`}
   html+=CK.html+`<div class="bar" style="width:${(t/TL.total*100).toFixed(2)}%"></div><div class="bug">THE <b>MAP</b> ANSWER</div>`;   // 카드는 배지·큰 글자·라벨 위, 로고·진행 막대·자막 아래
-  if(s===sc[sc.length-1]){const ws=TL.lines[TL.lines.length-1].words;const w=ws.find(w=>/^That/.test(w[0]));const t0=w?w[1]:!ws.length?TL.total-1.2:Math.max(ws[0][1],ws[ws.length-1][2]-1.2);
+  if(CFG.endcard&&s===sc[sc.length-1]){const ws=TL.lines[TL.lines.length-1].words;const w=ws.find(w=>/^That/.test(w[0]));const t0=w?w[1]:!ws.length?TL.total-1.2:Math.max(ws[0][1],ws[ws.length-1][2]-1.2);
     if(t>=t0)html+=`<div class="end" style="${pop(t0)}"><div class="a">${CFG.endcard[0]}</div><div class="b">${CFG.endcard[1]}</div></div>`}
   const L=TL.lines.find(l=>t>=l.t0&&t<l.t1+0.15);
   if(L){const ws=L.words;let wi=ws.findIndex(w=>t<w[2]);if(wi<0)wi=ws.length-1;const g=Math.floor(wi/3)*3;
