@@ -18,6 +18,7 @@ canvas{position:absolute;inset:0}
 .badge .s{font:800 34px IN;color:#FFC83D;margin-top:4px}
 .big{position:absolute;left:0;right:0;top:300px;text-align:center;font:400 150px AB;color:#fff;text-shadow:0 10px 40px rgba(0,0,0,.65)}
 .big .top{font:400 84px AB;margin-bottom:-22px}.big small.eq{font:400 72px AB;letter-spacing:2px}
+.big .now{font:400 60px AB;letter-spacing:2px;margin-top:6px}
 .big small{display:block;font:800 44px IN;color:#FFC83D;letter-spacing:4px;margin-top:-6px}
 .cap{position:absolute;left:60px;right:60px;top:1380px;text-align:center;font:400 86px AB;line-height:1.08;color:#fff;
   -webkit-text-stroke:3px #000;paint-order:stroke fill;text-shadow:0 8px 24px rgba(0,0,0,.7);text-transform:uppercase}
@@ -121,9 +122,9 @@ const groundAtW=(x,z)=>{const gx=Math.max(0,Math.min(NX-1,Math.round(x/S+NX/2)))
 const ctx={ENV,THREE,scene,CFG,meta,HL,cid,base,NX,NY,S,ll2w,ll2g,g2w,heightAt,groundAtW,bigRing,ease,T0,T1,cur,cam};
 const props=await makeProps(ctx);
 // 채워진 도장 (stamps): prep3d 가 옮겨 둔 나라 윤곽을 국기 무늬로 정점 색에 찍는다 — 지형에 저절로 붙고 땅 밖은 잘림 (2026-12-24 022)
-const STP=CFG.stamps?await J(DD+'stamps.json'):[]; STP.forEach((g,gi)=>{const id=meta.ids[CFG.stamps[gi].in], fl=props.flagTex(g.flag).image, lin=new THREE.Color();
+const STP=CFG.stamps?await J(DD+'stamps.json'):[]; STP.forEach((g,gi)=>{const id=meta.ids[CFG.stamps[gi].in], fl0=g.flags?null:props.flagTex(g.flag).image, lin=new THREE.Color();
   const cv=document.createElement('canvas');cv.width=NX;cv.height=NY;const x=cv.getContext('2d',{willReadFrequently:true});
-  g.st=g.rings.map(rs=>{const all=rs.flat(), bx=j=>[Math.min(...all.map(p=>p[j])),Math.max(...all.map(p=>p[j]))], [ax,ay]=bx(0),[cy,dy]=bx(1);
+  g.st=g.rings.map((rs,ri)=>{const fl=fl0||props.flagTex(g.flags[ri]).image, all=rs.flat(), bx=j=>[Math.min(...all.map(p=>p[j])),Math.max(...all.map(p=>p[j]))], [ax,ay]=bx(0),[cy,dy]=bx(1);
     x.clearRect(0,0,NX,NY);x.save();x.beginPath();rs.forEach(r=>{r.forEach((p,k)=>k?x.lineTo(p[0],p[1]):x.moveTo(p[0],p[1]));x.closePath()});x.clip();x.drawImage(fl,ax,cy,ay-ax,dy-cy);x.restore();
     x.lineWidth=CFG.stamps[gi].line||2;x.strokeStyle='#fff';x.lineJoin='round';x.stroke();
     const X0=Math.max(0,Math.floor(ax)-2),Y0=Math.max(0,Math.floor(cy)-2),w=Math.min(NX,Math.ceil(ay)+3)-X0,h=Math.min(NY,Math.ceil(dy)+3)-Y0,o=[];if(w<1||h<1)return o;
@@ -233,9 +234,10 @@ window.frame=(t)=>{
   const G=(CFG.big||{})[s]; if(G){let txt=G[0];const m=txt.match(/^COUNT:(\d+):(\d+):(.*)$/);
     if(m){const dp=props.driveOf(s);const v=+m[1]+(+m[2]-+m[1])*(dp?Math.max(0,Math.min(1,(ls-dp.from)/dp.dur)):1);txt=(RS&&dp&&ls<dp.from?'?':Math.round(v).toLocaleString('en-US'))+m[3]}
     if(txt.startsWith('STAMPS:')){const c=stampCount(s,ls);txt=(c||'?')+txt.slice(7)}   // 도장 수를 그대로 셈 (찍히기 전엔 ?)
-    html+=`<div class="big" style="${G[2]?'top:190px;':''}${i&&!(RS&&G[2]&&G[2]===((CFG.big||{})[prev]||[])[2])?pop(T0[s]+0.2):'opacity:1;transform:scale(1)'}">${G[2]?`<div class="top">${G[2]}</div>`:''}${txt}<small${G[2]?' class="eq"':''}>${G[1]}</small></div>`} // 첫 장면 훅은 0초부터 = 썸네일 프레임
-  for(const [txt,lo,la,c0,c1] of (CFG.labels||{})[s]||[]){if(ls<(c0||0.5)||(c1&&ls>c1))continue;const [x,z]=ll2w(lo,la);const v=new THREE.Vector3(x,groundAtW(x,z)+0.08,z).project(cam);const ty=(1-v.y)/2*H;if(ty>1300||ty<300||v.z>1)continue;
-    html+=`<div class="tag" style="${CFG.label_px?`font-size:${CFG.label_px}px;`:''}left:${((v.x+1)/2*W).toFixed(0)}px;top:${((1-v.y)/2*H).toFixed(0)}px;opacity:${Math.min(1,(ls-(c0||0.5))/0.4).toFixed(2)}">${txt}</div>`}
+    const sg=STP.find(g=>g.scene===s&&g.names), sn=sg?stampCount(s,ls):0;   // 서로 다른 나라 도장: 방금 찍힌 나라 이름 한 줄
+    html+=`<div class="big" style="${G[2]?'top:190px;':''}${CFG.big_px?`font-size:${CFG.big_px}px;`:''}${i&&!(RS&&G[2]&&G[2]===((CFG.big||{})[prev]||[])[2])?pop(T0[s]+0.2):'opacity:1;transform:scale(1)'}">${G[2]?`<div class="top">${G[2]}</div>`:''}${txt}<small${G[2]?' class="eq"':''}>${G[1]}</small>${sn?`<div class="now" style="${pop(T0[s]+sg.t[sn-1]-0.15)}">+ ${sg.names[sn-1]}</div>`:''}</div>`} // 첫 장면 훅은 0초부터 = 썸네일 프레임
+  for(const [txt,lo,la,c0,c1,px] of (CFG.labels||{})[s]||[]){if(ls<(c0||0.5)||(c1&&ls>c1))continue;const [x,z]=ll2w(lo,la);const v=new THREE.Vector3(x,groundAtW(x,z)+0.08,z).project(cam);const ty=(1-v.y)/2*H;if(ty>(CFG.label_y1||1300)||ty<300||v.z>1)continue;
+    html+=`<div class="tag" style="${px||CFG.label_px?`font-size:${px||CFG.label_px}px;letter-spacing:1px;`:''}left:${((v.x+1)/2*W).toFixed(0)}px;top:${((1-v.y)/2*H).toFixed(0)}px;opacity:${Math.min(1,(ls-(c0||0.5))/0.4).toFixed(2)}">${txt}</div>`}
   html+=CK.html+`<div class="bar" style="width:${(t/TL.total*100).toFixed(2)}%"></div><div class="bug">THE <b>MAP</b> ANSWER</div>`;   // 카드는 배지·큰 글자·라벨 위, 로고·진행 막대·자막 아래
   if(CFG.endcard&&s===sc[sc.length-1]){const ws=TL.lines[TL.lines.length-1].words;const w=ws.find(w=>/^That/.test(w[0]));const t0=w?w[1]:!ws.length?TL.total-1.2:Math.max(ws[0][1],ws[ws.length-1][2]-1.2);
     if(t>=t0)html+=`<div class="end" style="${pop(t0)}"><div class="a">${CFG.endcard[0]}</div><div class="b">${CFG.endcard[1]}</div></div>`}
@@ -244,6 +246,7 @@ window.frame=(t)=>{
     html+=`<div class="cap">${ws.slice(g,g+3).map((w,j)=>`<span class="${g+j===wi?'on':''}">${w[0]}</span>`).join(' ')}</div>`}
   ov.innerHTML=html; return cards.list.some(c=>c.type==='video')?cards.paint(ov):true;   // 영상 카드가 있으면 프레임 그림을 기다림(render.js 가 await)
 };
+for(let q=0;q<600&&![wtex,wland,wmask].every(x=>x.image&&x.image.width);q++)await new Promise(f=>setTimeout(f,50));   // 세계 배경 그림이 다 온 뒤 시작 (2026-12-31: 첫 컷 위쪽이 검게 나온 것)
 await document.fonts.load('400 80px AB');await document.fonts.load('800 40px IN');
 window.ready=true;
 </script></body></html>

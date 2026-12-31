@@ -83,6 +83,24 @@ print(NX,NY,float(h.max())*7000)
 if cfg.get('stamps'):
     idg=np.asarray(idm); kmx=math.radians((LON1-LON0)/(NX-1))*6371; coslat=np.cos(np.radians(lats)); SO=[]
     for sp in cfg['stamps']:
+        if sp.get('list'):   # 서로 다른 나라를 한 번씩 (024): "c":[경도,위도] 중심 정적 평면에서 "at":[동 km,북 km] 자리에 실제 크기로 — 자리는 pack_stamps.py 가 찾는다
+            def fw(r,lo0,la0):
+                r=np.radians(np.array(r)[:,:2]); l,f,a=r[:,0]-math.radians(lo0),r[:,1],math.radians(la0); k=np.sqrt(2/(1+math.sin(a)*np.sin(f)+math.cos(a)*np.cos(f)*np.cos(l)))
+                return np.stack([k*np.cos(f)*np.sin(l),k*(math.cos(a)*np.sin(f)-math.sin(a)*np.cos(f)*np.cos(l))],-1)
+            sa=lambda q:abs(float(np.sum(q[:,0]*np.roll(q[:,1],-1)-q[:,1]*np.roll(q[:,0],-1))))/2
+            lo1,la1=[math.radians(v) for v in sp['c']]; ST=[]; used=np.zeros((NY,NX),bool); ov=out_a=0; km2=(coslat[:,None]*kmx)**2; inid=idg==IDS[cfg['countries'][sp['in']]['admin']]*40
+            for it in sp['list']:
+                big=[np.array(p[0])[:,:2] for p in polys(G[it['of']])]; mid=[r.mean(0) for r in big]; A=[sa(fw(r,*m)) for r,m in zip(big,mid)]; m0=mid[int(np.argmax(A))]
+                big=[r for r,a,m in zip(big,A,mid) if a>0.05*max(A) and np.hypot(*(m-m0))<25]; al=np.concatenate(big); c0=(al.max(0)+al.min(0))/2; rs=[]   # 작은 섬·멀리 떨어진 땅은 뺌
+                for r in big:
+                    q=fw(r,*c0)+np.array(it['at'])/6371; rho=np.hypot(q[:,0],q[:,1])+1e-12; c=2*np.arcsin(rho/2)
+                    la=np.arcsin(np.cos(c)*math.sin(la1)+q[:,1]*np.sin(c)*math.cos(la1)/rho); lo=lo1+np.arctan2(q[:,0]*np.sin(c),rho*math.cos(la1)*np.cos(c)-q[:,1]*math.sin(la1)*np.sin(c))
+                    rs.append([[round(v,1) for v in P(math.degrees(a),math.degrees(b))] for a,b in zip(lo,la)])
+                im_=Image.new('L',(NX,NY),0); [ImageDraw.Draw(im_).polygon([tuple(p) for p in r],fill=255) for r in rs]; m_=np.asarray(im_)>0
+                print('stamp',it['of'],'면적 km2',int((m_*km2).sum())); ov+=(m_&used)@np.ones(NX)@km2[:,0]; out_a+=(m_&~inid)@np.ones(NX)@km2[:,0]; used|=m_; ST.append(rs)
+            n_=len(ST); t_=[sp.get('from',0.8)+sp.get('dur',3.5)*(k/max(1,n_-1))**sp.get('pow',0.7) for k in range(n_)]
+            print('합 km2',int((used*km2).sum()),'겹침 km2',int(ov),'땅 밖 km2',int(out_a),'(테두리 칸 포함)')
+            SO.append(dict(scene=sp['scene'],flags=[i['flag'] for i in sp['list']],names=[i.get('name',i['of'].upper()) for i in sp['list']],first=bool(sp.get('first')),t=[round(v,3) for v in t_],rings=ST)); continue
         big=[p[0] for p in polys(G[sp['of']])]; sh=lambda r:abs(sum(math.radians(a[0]-b[0])*(math.sin(math.radians(a[1]))+math.sin(math.radians(b[1])))/2 for a,b in zip(r,r[1:]+r[:1])))
         A=[sh(r) for r in big]; rings=[np.radians(np.array(r)[:,:2]) for r,a in zip(big,A) if a>0.05*max(A)]   # 작은 섬은 뺌
         lo0,la0=[(max(r[:,j].max() for r in rings)+min(r[:,j].min() for r in rings))/2 for j in (0,1)]

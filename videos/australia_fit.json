@@ -1,0 +1,360 @@
+{
+ "id": "024-australia_fit",
+ "title": "How many countries fit in Australia?",
+ "format": "E21-b",
+ "globe": false,
+ "tail": 0.3,
+ "bgm": "bright",
+ "color0": true,
+ "prop_sfx": false,
+ "sea": {
+  "deep": "#1f7f95",
+  "shallow": "#48cbd3",
+  "fog": "#1f7f95",
+  "bg": "#1f7f95"
+ },
+ "region": {
+  "lon": [
+   106,
+   161
+  ],
+  "lat": [
+   -50,
+   -4
+  ],
+  "nx": 1000,
+  "smooth": 1.0
+ },
+ "countries": {
+  "australia": {
+   "admin": "Australia",
+   "color": "#ff7a1a"
+  }
+ },
+ "borders": {},
+ "lines": [
+  [
+   "hook",
+   "",
+   15.15
+  ]
+ ],
+ "stamps": [
+  {
+   "scene": "hook",
+   "in": "australia",
+   "c": [
+    133.4008,
+    -24.9264
+   ],
+   "from": 0.9,
+   "dur": 13.6,
+   "pow": 0.85,
+   "first": true,
+   "line": 2.5,
+   "list": [
+    {
+     "of": "Germany",
+     "flag": "germany",
+     "at": [
+      -1180.9,
+      124.5
+     ]
+    },
+    {
+     "of": "United Kingdom",
+     "flag": "#d4122e",
+     "at": [
+      -191.5,
+      232.2
+     ],
+     "name": "UK"
+    },
+    {
+     "of": "Philippines",
+     "flag": "#0038a8",
+     "at": [
+      1228.9,
+      349.9
+     ]
+    },
+    {
+     "of": "Italy",
+     "flag": "italy",
+     "at": [
+      1232.0,
+      -480.9
+     ]
+    },
+    {
+     "of": "France",
+     "flag": "france",
+     "at": [
+      414.3,
+      456.9
+     ]
+    },
+    {
+     "of": "Poland",
+     "flag": "poland",
+     "at": [
+      453.6,
+      -342.7
+     ]
+    },
+    {
+     "of": "Bangladesh",
+     "flag": "#006a4e",
+     "at": [
+      730.0,
+      -1239.5
+     ]
+    },
+    {
+     "of": "Spain",
+     "flag": "spain",
+     "at": [
+      -1063.1,
+      -700.7
+     ]
+    },
+    {
+     "of": "Romania",
+     "flag": "romania",
+     "at": [
+      -182.4,
+      -494.1
+     ]
+    },
+    {
+     "of": "Sweden",
+     "flag": "sweden",
+     "at": [
+      -515.9,
+      398.3
+     ]
+    },
+    {
+     "of": "Ghana",
+     "flag": "ghana",
+     "at": [
+      20.8,
+      1082.6
+     ]
+    },
+    {
+     "of": "Cuba",
+     "flag": "#d4122e",
+     "at": [
+      835.6,
+      -925.0
+     ]
+    },
+    {
+     "of": "Portugal",
+     "flag": "portugal",
+     "at": [
+      -1539.7,
+      -770.1
+     ]
+    },
+    {
+     "of": "Bulgaria",
+     "flag": "bulgaria",
+     "at": [
+      -920.4,
+      713.1
+     ]
+    },
+    {
+     "of": "Hungary",
+     "flag": "hungary",
+     "at": [
+      1402.9,
+      -1207.8
+     ]
+    },
+    {
+     "of": "Czechia",
+     "flag": "czechia",
+     "at": [
+      1276.5,
+      -757.1
+     ]
+    },
+    {
+     "of": "Ireland",
+     "flag": "ireland",
+     "at": [
+      -1855.9,
+      76.7
+     ]
+    },
+    {
+     "of": "Sri Lanka",
+     "flag": "#8d153a",
+     "at": [
+      1101.9,
+      -1344.6
+     ]
+    },
+    {
+     "of": "Netherlands",
+     "flag": "netherlands",
+     "at": [
+      -687.3,
+      -690.0
+     ]
+    },
+    {
+     "of": "Belgium",
+     "flag": "belgium",
+     "at": [
+      1045.2,
+      -531.8
+     ]
+    },
+    {
+     "of": "Switzerland",
+     "flag": "switzerland",
+     "at": [
+      291.7,
+      -659.4
+     ]
+    }
+   ]
+  }
+ ],
+ "shots": {
+  "hook": [
+   [
+    133.6,
+    -23.2
+   ],
+   47,
+   76,
+   0
+  ]
+ },
+ "orbit": {
+  "hook": 4
+ },
+ "tint": {
+  "hook": {
+   "australia": 1
+  }
+ },
+ "lift": {
+  "hook": {
+   "australia": 0.6
+  }
+ },
+ "exaggerate": {
+  "hook": 1.5
+ },
+ "badges": {},
+ "big": {
+  "hook": [
+   "STAMPS:",
+   "COUNTRIES",
+   "AUSTRALIA FITS"
+  ]
+ },
+ "labels": {
+  "hook": [
+   [
+    "GERMANY",
+    121.74,
+    -23.41,
+    0.01,
+    null,
+    34
+   ],
+   [
+    "UK",
+    131.87,
+    -23.29,
+    1.97,
+    null,
+    40
+   ],
+   [
+    "PHILIPPINES",
+    146.37,
+    -21.52,
+    2.82,
+    null,
+    32
+   ],
+   [
+    "ITALY",
+    145.68,
+    -27.91,
+    3.61,
+    null,
+    40
+   ],
+   [
+    "FRANCE",
+    137.96,
+    -20.89,
+    4.36,
+    null,
+    40
+   ],
+   [
+    "POLAND",
+    138.22,
+    -27.75,
+    5.09,
+    null,
+    34
+   ],
+   [
+    "BANGLADESH",
+    141.35,
+    -35.67,
+    5.79,
+    null,
+    32
+   ],
+   [
+    "SPAIN",
+    121.77,
+    -30.3,
+    6.47,
+    null,
+    40
+   ],
+   [
+    "ROMANIA",
+    131.53,
+    -29.48,
+    7.14,
+    null,
+    34
+   ],
+   [
+    "SWEDEN",
+    128.27,
+    -18.04,
+    7.8,
+    null,
+    34
+   ],
+   [
+    "GHANA",
+    133.4,
+    -15.2,
+    8.45,
+    null,
+    40
+   ]
+  ]
+ },
+ "props": [],
+ "zoom0": 1.25,
+ "shade_b": 0.0,
+ "label_y1": 1500,
+ "big_px": 210
+}

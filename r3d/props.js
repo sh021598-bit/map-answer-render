@@ -31,6 +31,12 @@ function flagTex(kind){const c=document.createElement('canvas');c.width=192;c.he
     const st=(cx,cy,col)=>{g.fillStyle=col;g.beginPath();for(let i=0;i<10;i++){const a=-Math.PI/2+i*Math.PI/5,rr=i%2?6:15;g.lineTo(cx+rr*Math.cos(a),cy+rr*Math.sin(a))}g.fill()};st(48,32,'#005293');st(144,96,'#d21034')}
   else if(kind==='germany') bands(['#111111','#dd0000','#ffce00']);
   else if(kind==='portugal'){g.fillStyle='#da291c';g.fillRect(0,0,192,128);g.fillStyle='#046a38';g.fillRect(0,0,77,128);g.fillStyle='#ffe900';g.beginPath();g.arc(77,64,25,0,7);g.fill();g.fillStyle='#da291c';g.fillRect(64,48,26,32);g.fillStyle='#fff';g.fillRect(70,54,14,20)}
+  else if(kind==='spain') bands(['#c60b1e','#ffc400','#ffc400','#c60b1e']);
+  else if(kind==='hungary') bands(['#ce2939','#ffffff','#477050']);
+  else if(kind==='bulgaria') bands(['#ffffff','#00966e','#d62612']);
+  else if(kind==='ghana') bands(['#ce1126','#fcd116','#006b3f']);
+  else if(['italy','romania','ireland'].includes(kind)){const k={italy:['#009246','#fff','#ce2b37'],romania:['#002b7f','#fcd116','#ce1126'],ireland:['#169b62','#fff','#ff883e']}[kind];k.forEach((q,i)=>{g.fillStyle=q;g.fillRect(i*64,0,64,128)})}
+  else if(kind==='sweden'){g.fillStyle='#006aa7';g.fillRect(0,0,192,128);g.fillStyle='#fecc00';g.fillRect(60,0,30,128);g.fillRect(0,52,192,26)}
   else if(kind==='poland') bands(['#ffffff','#dc143c']);
   else if(kind==='austria') bands(['#c8102e','#ffffff','#c8102e']);
   else if(kind==='netherlands') bands(['#ae1c28','#ffffff','#21468b']);

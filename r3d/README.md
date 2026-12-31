@@ -33,3 +33,8 @@
 - `regions` 편에서는 `COUNT:` 가 세기 시작(숨은 drive 의 `from`) 전엔 「?」, 윗줄이 앞 장면과 같으면 큰 글자가 다시 튀지 않는다.
 - `endcard` 를 빼면 구독 카드 없음 (E22) · `"label_px":54` 라벨 크기(기본 40) · `"shade_b":0.25` 자막 띠용 아래 어둠 농도(말 없는 편).
 - 두 나라 최단 거리는 고도 타일로 잰다(출처 값이 갈릴 때) — 라벨은 화면 y 300~1300px 안에만 그려진다.
+
+## 큰 나라 안에 서로 다른 나라 넣기 (2026-12-31, 024 `videos/australia_fit.json`)
+- `"stamps":[{"scene","in":"australia","c":[경도,위도],"list":[{"of":"Germany","flag":"germany","at":[동 km,북 km],"name":"표시 이름"}…],"from","dur","pow","first":true}]` — 나라마다 1개씩 실제 크기로. 자리는 `pack_stamps.py` 가 찾고, prep3d 가 면적·겹침·땅 밖 km2 를 찍는다(0 에 가까워야 함). 큰 글자 밑에 방금 들어간 나라 이름이 저절로 뜬다.
+- `"big_px":210` 숫자 크기 · `"label_y1":1500` 라벨 아래 한계(말 없는 편만) · 라벨 6번째 값 = 그 라벨 글자 크기. 새 국기: spain·hungary·bulgaria·ghana·italy·romania·ireland·sweden.
+- 세계 배경 그림이 다 온 뒤에 첫 프레임을 그린다(그전엔 첫 컷 위쪽이 검게 나올 수 있었다).
